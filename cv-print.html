@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Youssef Ahmed - CV</title>
+  <style>
+    @page { size: A4; margin: 12mm 14mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      color: #0f172a;
+      background: #f1f5f9;
+      line-height: 1.42;
+      font-size: 10.2pt;
+    }
+    .print-bar {
+      max-width: 210mm;
+      margin: 14px auto 0;
+      padding: 10px 16px;
+      background: #1e293b;
+      color: #f8fafc;
+      border-radius: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+    }
+    .print-btn {
+      background: #2563eb;
+      color: #fff;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 12px auto 24px;
+      background: #ffffff;
+      padding: 14mm 16mm;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    }
+    @media print {
+      body { background: #fff; }
+      .print-bar { display: none !important; }
+      .page { margin: 0; padding: 0; box-shadow: none; width: auto; min-height: auto; }
+    }
+    header {
+      border-bottom: 2px solid #1e3a8a;
+      padding-bottom: 8px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-size: 20pt;
+      font-weight: 800;
+      color: #0f172a;
+      letter-spacing: 0.4px;
+    }
+    .role {
+      font-size: 10.8pt;
+      font-weight: 600;
+      color: #1d4ed8;
+      margin-top: 2px;
+    }
+    .contact {
+      margin-top: 5px;
+      font-size: 9pt;
+      color: #334155;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+    }
+    .contact a { color: #1d4ed8; text-decoration: none; }
+    section { margin-bottom: 10px; }
+    h2 {
+      font-size: 10.8pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: #1e3a8a;
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 2px;
+      margin-bottom: 6px;
+    }
+    p { font-size: 9.6pt; color: #1e293b; }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 3px;
+      font-size: 9.4pt;
+    }
+    .item { margin-bottom: 7px; }
+    .item-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-weight: 700;
+      font-size: 9.8pt;
+      color: #0f172a;
+    }
+    .item-sub {
+      font-size: 9pt;
+      color: #475569;
+      font-style: italic;
+      margin-bottom: 2px;
+    }
+    ul { padding-left: 16px; margin-top: 2px; }
+    li { font-size: 9.3pt; color: #1e293b; margin-bottom: 2.5px; }
+    .proj-link { font-weight: 400; font-size: 8.6pt; color: #1d4ed8; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="print-bar">
+    <span>اضغط <strong>Save as PDF / حفظ كـ PDF</strong> واختر الوجهة: <code>C:\Users\dell\Downloads\PERTOFILO\cv.pdf</code> (بدون Headers &amp; Footers)</span>
+    <button class="print-btn" onclick="window.print()">طباعة / حفظ PDF</button>
+  </div>
+
+  <div class="page">
+    <header>
+      <h1>YOUSSEF AHMED</h1>
+      <div class="role">Data Analyst | AI Automation Developer | Full-Stack &amp; BI Systems Engineer</div>
+      <div class="contact">
+        <span>Email: <a href="mailto:youssefahmed357402@gmail.com">youssefahmed357402@gmail.com</a></span>
+        <span>Phone / WhatsApp: +20 100 816 8639</span>
+        <span>Portfolio: <a href="https://youssefahmed57.github.io/">youssefahmed57.github.io</a></span>
+        <span>GitHub: <a href="https://github.com/youssefahmed57">github.com/youssefahmed57</a></span>
+        <span>LinkedIn: <a href="https://www.linkedin.com/in/youssef-ahmed-zeus">linkedin.com/in/youssef-ahmed-zeus</a></span>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p>
+        Data Analyst, AI Automation Developer, and Full-Stack Builder specializing in turning operational data into executive Power BI dashboards, applied Machine Learning pipelines, and end-to-end software and automation systems. Proven track record delivering healthcare BI suites in Saudi Arabia, commercial ERP analytics, POS &amp; e-commerce ecosystems, and 5.0/5.0-rated n8n &amp; BI solutions on Khamsat.
+      </p>
+    </section>
+
+    <section>
+      <h2>Core Skills</h2>
+      <div class="skills-grid">
+        <div><strong>Data Analytics &amp; BI:</strong> Python, Pandas, SQL, Power BI, DAX, Power Query, Star-Schema Modeling, Advanced Excel, KPI Analysis, ETL</div>
+        <div><strong>Machine Learning &amp; AI:</strong> Scikit-learn, XGBoost, LightGBM, YOLOv8 (Computer Vision), Neural Networks, RAG, OpenAI/Gemini APIs, Prompt Engineering</div>
+        <div><strong>Automation &amp; Backend:</strong> n8n Workflow Automation, FastAPI, PostgreSQL, MongoDB, Alembic, Docker, REST APIs, Webhooks, WhatsApp/Telegram Integration</div>
+        <div><strong>Frontend &amp; Systems:</strong> Next.js, React, TypeScript, Drizzle ORM, Electron POS, Flutter, Streamlit, Git/GitHub, Pytest, Playwright</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Professional Experience</h2>
+      <div class="item">
+        <div class="item-head">
+          <span>Freelance Data Analyst, AI Automation &amp; Systems Developer</span>
+          <span>2023 — Present</span>
+        </div>
+        <div class="item-sub">Independent Practice &amp; Khamsat (5.0 / 5.0 Rating • 100% Client Satisfaction)</div>
+        <ul>
+          <li><strong>Executive Healthcare BI (Saudi Arabia):</strong> Engineered a Power BI Semantic Model and multi-page executive report for a private hospital in Saudi Arabia tracking daily physician performance, revenue streams (Cash, Insurance, Credit, Licenses), morning/evening shift productivity, patients-per-hour efficiency, and emergency volume.</li>
+          <li><strong>Al-Aseel Coffee (بن الأصيل) — Brand Partner &amp; Systems Engineer:</strong> Co-built a live digital commerce &amp; POS ecosystem (<a class="proj-link" href="https://al-aseel.72.62.148.31.sslip.io/shop">Live Store</a>) using Next.js, TypeScript, PostgreSQL (Drizzle ORM), an Electron desktop POS app, WhatsApp ordering, and AI-generated product imagery.</li>
+          <li><strong>Omer Shop, POS &amp; E-Wallets System:</strong> Built and deployed a live Arabic RTL retail management system (<a class="proj-link" href="https://o7to5d1nmhjqaammpchd9vqa.72.62.148.31.sslip.io">Live App</a>) tracking Fawry/Aman machines, Vodafone Cash &amp; InstaPay wallets, real-time liquidity, 7-day profit charts, and customer advances (React, Express, SQL.js, JWT) with automated E2E &amp; financial tests.</li>
+          <li><strong>AI &amp; Workflow Automation (n8n):</strong> Built autonomous n8n + GPT-4 lead qualification and CRM sync pipelines with WhatsApp/Telegram alerts, reducing response latency from 4+ hours to under 30 seconds.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Key Projects</h2>
+      <div class="item">
+        <div class="item-head">
+          <span>Smart Museum &amp; Tour Guide Ecosystem + RAG AI Assistant <span class="proj-link">(Graduation Project)</span></span>
+          <span>Flutter • FastAPI • MongoDB • RAG</span>
+        </div>
+        <ul>
+          <li>Architected a multi-platform smart museum system uniting a Flutter mobile app (QR scanner, TTS narration, museum passport), a React/Vite AI web guide, and a FastAPI + MongoDB backend with JWT auth, gamification, and an Advanced RAG / Gemini FAQ assistant.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <span>Code Belaraby — Full-Stack E-Learning Platform <a class="proj-link" href="https://uq2tn5flb5236qfdc1uz7fn1.72.62.148.31.sslip.io/">(Live Platform)</a></span>
+          <span>FastAPI • Next.js • PostgreSQL • Docker</span>
+        </div>
+        <ul>
+          <li>Engineered a production-ready Arabic RTL coding platform for high-school students featuring encrypted video, Monaco code editor with isolated Judge0 execution, automated lesson unlocking, InstaPay/Vodafone Cash receipt review, and Pytest + Playwright E2E tests.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <span>ApexML — AutoML &amp; Unsupervised Analytics Studio <a class="proj-link" href="https://apexml-studio.streamlit.app/">(Live App)</a></span>
+          <span>Python • Streamlit • Scikit-learn • XGBoost</span>
+        </div>
+        <ul>
+          <li>Built and deployed an interactive AutoML platform supporting automated preprocessing, repeated 5-fold cross-validation, weighted ensemble/stacking benchmarking, threshold optimization, and unsupervised clustering (NTI Flagship Project).</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <span>Cottonil Commercial &amp; ERP Data Analytics</span>
+          <span>Python • Pandas • Excel • HTML Reporting</span>
+        </div>
+        <ul>
+          <li>Developed a Python &amp; Excel commercial analytics pipeline reconciling gross/net sales pre/post discount, purchasing, inventory stocktaking, item movement, and supplier account statements from Arabic ERP exports.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <span>Computer Vision &amp; Applied Machine Learning Projects</span>
+          <span>YOLOv8 • Docker • XGBoost • Flask</span>
+        </div>
+        <ul>
+          <li><strong>Shoplifting Detection (YOLOv8):</strong> Containerized real-time retail surveillance detection pipeline using YOLOv8, OpenCV, and Docker Compose.</li>
+          <li><strong>Customer Repurchase &amp; Value ML + FinTech:</strong> Dual Classification/Regression Streamlit suite (XGBoost, Neural Networks), Credit Card Fraud Detection (SMOTE, KNN, SVM), I-Score Credit Scoring Flask/EXE app, and Wuzzuf Jobs Scraper + PySpark analytics.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education &amp; Accredited Training</h2>
+      <ul>
+        <li><strong>B.Sc. in Computers &amp; Artificial Intelligence</strong> — Menoufia National University (2022 — 2026) | Major: IoT &amp; Big Data Analysis</li>
+        <li><strong>Data Analysis Training</strong> — Digital Egypt Pioneers Initiative (DEPI | MCIT)</li>
+        <li><strong>Applied Machine Learning Training</strong> — National Telecommunication Institute (NTI Accredited)</li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
