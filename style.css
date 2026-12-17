@@ -1016,7 +1016,29 @@ body.light-mode .filter-btn {
     transition: var(--transition-bounce);
     border: 1px solid var(--glass-border-dark);
     position: relative;
-    group: hover;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-content .project-tech {
+    margin-top: auto;
+    padding-top: 0.75rem;
+}
+
+body.light-mode .hero-proof-strip > div {
+    background: rgba(255, 255, 255, 0.9) !important;
+    border-color: var(--border-color) !important;
+    box-shadow: var(--shadow-sm);
+}
+
+body.light-mode .hero-proof-strip > div > div:last-child {
+    color: var(--text-muted) !important;
 }
 
 body.light-mode .project-card {

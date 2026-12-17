@@ -88,9 +88,11 @@
                 <li><a href="#services" class="nav-link" data-key="navWhatIDo">Services</a></li>
                 <li><a href="#projects" class="nav-link" data-key="navProjects">Projects</a></li>
                 <li><a href="#skills" class="nav-link" data-key="navSkills">Skills</a></li>
+                <li><a href="#experience" class="nav-link" data-key="navExperience">Experience</a></li>
                 <li><a href="#education" class="nav-link" data-key="navEducation">Education</a></li>
                 <li><a href="#testimonials" class="nav-link" data-key="navReviews">Reviews</a></li>
                 <li><a href="#contact" class="nav-link" data-key="navContact">Contact</a></li>
+                <li><a href="cv.pdf" target="_blank" download="Youssef_Ahmed_CV.pdf" class="nav-link" style="color:var(--accent-cyan);font-weight:700;" data-key="navCV"><i class="fas fa-file-arrow-down"></i> CV</a></li>
             </ul>
 
             <!-- Controls -->
@@ -136,7 +138,8 @@
                     <span class="hero-pill"><i class="fas fa-database"></i> SQL</span>
                     <span class="hero-pill"><i class="fas fa-brain"></i> Machine Learning</span>
                     <span class="hero-pill"><i class="fas fa-project-diagram"></i> n8n</span>
-                    <span class="hero-pill"><i class="fas fa-robot"></i> AI Automation</span>
+                    <span class="hero-pill"><i class="fas fa-robot"></i> RAG &amp; AI Agents</span>
+                    <span class="hero-pill"><i class="fas fa-code"></i> FastAPI &amp; Next.js</span>
                 </div>
 
                 <!-- Hero Actions -->
@@ -160,6 +163,26 @@
                     <a href="#contact" class="hero-social-link" aria-label="Direct Contact">
                         <i class="fas fa-envelope"></i> <span>Contact</span>
                     </a>
+                </div>
+
+                <!-- Quick Proof / Impact Strip -->
+                <div class="hero-proof-strip" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:0.85rem;margin-top:1.75rem;max-width:560px;">
+                    <div style="background:rgba(15,15,46,0.55);border:1px solid rgba(255,255,255,0.08);border-radius:0.85rem;padding:0.75rem 0.9rem;text-align:center;backdrop-filter:blur(8px);">
+                        <div style="font-size:1.35rem;font-weight:800;color:var(--accent-cyan);">12+</div>
+                        <div style="font-size:0.75rem;color:var(--text-dark-muted);" data-key="proof1">Documented Projects</div>
+                    </div>
+                    <div style="background:rgba(15,15,46,0.55);border:1px solid rgba(255,255,255,0.08);border-radius:0.85rem;padding:0.75rem 0.9rem;text-align:center;backdrop-filter:blur(8px);">
+                        <div style="font-size:1.35rem;font-weight:800;color:#34d399;">4</div>
+                        <div style="font-size:0.75rem;color:var(--text-dark-muted);" data-key="proof2">Live Deployed Apps</div>
+                    </div>
+                    <div style="background:rgba(15,15,46,0.55);border:1px solid rgba(255,255,255,0.08);border-radius:0.85rem;padding:0.75rem 0.9rem;text-align:center;backdrop-filter:blur(8px);">
+                        <div style="font-size:1.35rem;font-weight:800;color:#fbbf24;">5.0 ★</div>
+                        <div style="font-size:0.75rem;color:var(--text-dark-muted);" data-key="proof3">Khamsat Rating</div>
+                    </div>
+                    <div style="background:rgba(15,15,46,0.55);border:1px solid rgba(255,255,255,0.08);border-radius:0.85rem;padding:0.75rem 0.9rem;text-align:center;backdrop-filter:blur(8px);">
+                        <div style="font-size:1.35rem;font-weight:800;color:#a78bfa;">KSA &amp; EG</div>
+                        <div style="font-size:0.75rem;color:var(--text-dark-muted);" data-key="proof4">Client Deliveries</div>
+                    </div>
                 </div>
             </div>
             <div class="hero-image-wrapper">
@@ -363,9 +386,18 @@
     <section class="projects section" id="projects">
         <div class="container">
             <h2 class="section-title gradient-text" data-key="projectsTitle">Featured Work</h2>
-            <p style="text-align:center;max-width:700px;margin:-1.5rem auto 2.5rem;color:var(--text-dark-muted);" data-key="projectsSubtitle">
+            <p style="text-align:center;max-width:700px;margin:-1.5rem auto 2rem;color:var(--text-dark-muted);" data-key="projectsSubtitle">
                 Selected projects demonstrating how I apply data analysis, machine learning, and automation to real-world problems.
             </p>
+
+            <!-- Project Category Filter Tabs -->
+            <div class="project-filter" id="projectFilters" role="tablist" aria-label="Filter projects by category">
+                <button type="button" class="filter-btn active" data-filter="all" data-key="filterAll" style="background:transparent;cursor:pointer;font-family:inherit;">All Projects (12)</button>
+                <button type="button" class="filter-btn" data-filter="data" data-key="filterData" style="background:transparent;cursor:pointer;font-family:inherit;">Data &amp; BI</button>
+                <button type="button" class="filter-btn" data-filter="ml" data-key="filterML" style="background:transparent;cursor:pointer;font-family:inherit;">ML &amp; Computer Vision</button>
+                <button type="button" class="filter-btn" data-filter="automation" data-key="filterAuto" style="background:transparent;cursor:pointer;font-family:inherit;">AI, RAG &amp; Automation</button>
+                <button type="button" class="filter-btn" data-filter="fullstack" data-key="filterFullstack" style="background:transparent;cursor:pointer;font-family:inherit;">Full-Stack &amp; POS</button>
+            </div>
 
             <div class="projects-grid">
                 <!-- Project 1: ApexML AutoML Platform -->
@@ -509,6 +541,265 @@
                         </div>
                     </div>
                 </div>
+
+                <!-- Project 5: Smart Museum & Tour Guide + RAG AI Assistant (Graduation Project) -->
+                <div class="project-card animate-on-scroll fade-in-up" data-category="automation">
+                    <div class="project-img-container" style="background:linear-gradient(135deg, #1e1b4b 0%, #312e81 50%, #0f172a 100%);display:flex;align-items:center;justify-content:center;position:relative;">
+                        <span style="position:absolute;top:12px;left:12px;z-index:2;font-size:0.78rem;font-weight:700;padding:0.3rem 0.75rem;border-radius:1rem;background:rgba(10,10,26,0.88);backdrop-filter:blur(6px);border:1px solid rgba(6,182,212,0.45);color:var(--accent-cyan);display:flex;align-items:center;gap:0.4rem;">
+                            <i class="fas fa-graduation-cap"></i> <span data-key="badgeGradProj">Graduation Project</span>
+                        </span>
+                        <div style="text-align:center;color:rgba(255,255,255,0.9);">
+                            <i class="fas fa-landmark" style="font-size:3.2rem;color:#06b6d4;filter:drop-shadow(0 0 18px rgba(6,182,212,0.45));"></i>
+                            <div style="margin-top:0.6rem;font-size:0.85rem;font-weight:600;letter-spacing:0.5px;color:#cbd5e1;">Flutter + FastAPI + RAG AI</div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category" data-key="projMuseumCat">Graduation Project • AI &amp; Mobile</span>
+                        <h4 class="project-title" data-key="projMuseumTitle">Smart Museum &amp; Tour Guide + RAG AI</h4>
+                        <div class="project-desc-block">
+                            <p class="project-desc-item" data-key="projMuseumChallenge"><strong>Challenge:</strong> Static museum plaques and generic audio guides lack personalization, real-time Q&amp;A, and visitor engagement tracking.</p>
+                            <p class="project-desc-item" data-key="projMuseumSolution"><strong>Solution:</strong> Multi-platform smart museum ecosystem combining a Flutter mobile app, React/Vite web guide, FastAPI + MongoDB backend, and an Advanced RAG FAQ bot.</p>
+                            <p class="project-desc-item" data-key="projMuseumBuilt"><strong>What I Built:</strong> QR exhibit scanner, TTS audio narration, museum passport &amp; gamification engine, JWT auth, and Gemini/RAG grounded Q&amp;A.</p>
+                            <p class="project-desc-item" data-key="projMuseumOutcome"><strong>Outcome / Value:</strong> Delivered a complete end-to-end graduation system uniting mobile UX, backend analytics, and retrieval-augmented AI.</p>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">FastAPI</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">RAG</span>
+                            <span class="tech-tag">Gemini API</span>
+                            <span class="tech-tag">React</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6: Saudi Private Hospital — Executive Physician & Revenue BI Suite -->
+                <div class="project-card animate-on-scroll fade-in-up" data-category="data">
+                    <div class="project-img-container" style="background:linear-gradient(135deg, #064e3b 0%, #0f172a 60%, #1e1b4b 100%);display:flex;align-items:center;justify-content:center;position:relative;">
+                        <span style="position:absolute;top:12px;left:12px;z-index:2;font-size:0.78rem;font-weight:700;padding:0.3rem 0.75rem;border-radius:1rem;background:rgba(10,10,26,0.88);backdrop-filter:blur(6px);border:1px solid rgba(16,185,129,0.45);color:#34d399;display:flex;align-items:center;gap:0.4rem;">
+                            <i class="fas fa-briefcase"></i> <span data-key="badgeClientKSA">Client • Saudi Arabia</span>
+                        </span>
+                        <div style="text-align:center;color:rgba(255,255,255,0.9);">
+                            <i class="fas fa-hospital-user" style="font-size:3.2rem;color:#34d399;filter:drop-shadow(0 0 18px rgba(16,185,129,0.45));"></i>
+                            <div style="margin-top:0.6rem;font-size:0.85rem;font-weight:600;letter-spacing:0.5px;color:#cbd5e1;">Power BI Semantic Model</div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category" data-key="projKsaCat">Client BI • Healthcare (KSA)</span>
+                        <h4 class="project-title" data-key="projKsaTitle">Hospital Physician &amp; Revenue BI Suite</h4>
+                        <div class="project-desc-block">
+                            <p class="project-desc-item" data-key="projKsaChallenge"><strong>Challenge:</strong> Hospital leadership in Saudi Arabia needed daily visibility into physician productivity, shift utilization, and revenue across payment channels.</p>
+                            <p class="project-desc-item" data-key="projKsaSolution"><strong>Solution:</strong> Custom Power BI Semantic Model &amp; multi-page executive report tracking daily physician performance and clinical revenue.</p>
+                            <p class="project-desc-item" data-key="projKsaBuilt"><strong>What I Built:</strong> DAX measures for Cash/Insurance/Credit/License revenue, Morning vs. Evening shift income, New vs. Returning patients, Patients/Hour, and ER volume.</p>
+                            <p class="project-desc-item" data-key="projKsaOutcome"><strong>Outcome / Value:</strong> Replaced fragmented daily sheets with real-time executive KPIs for hospital management decision-making.</p>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Power BI</span>
+                            <span class="tech-tag">DAX</span>
+                            <span class="tech-tag">Semantic Model</span>
+                            <span class="tech-tag">Time Intelligence</span>
+                            <span class="tech-tag">Healthcare KPIs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 7: Code Belaraby — Full-Stack E-Learning Platform -->
+                <div class="project-card animate-on-scroll fade-in-up" data-category="fullstack">
+                    <div class="project-img-container" style="background:linear-gradient(135deg, #312e81 0%, #1e293b 60%, #0f172a 100%);display:flex;align-items:center;justify-content:center;position:relative;">
+                        <a href="https://uq2tn5flb5236qfdc1uz7fn1.72.62.148.31.sslip.io/" target="_blank" rel="noopener noreferrer"
+                           style="position:absolute;top:12px;left:12px;z-index:2;font-size:0.78rem;font-weight:700;padding:0.3rem 0.75rem;border-radius:1rem;background:rgba(10,10,26,0.88);backdrop-filter:blur(6px);border:1px solid rgba(16,185,129,0.5);color:#34d399;display:flex;align-items:center;gap:0.45rem;text-decoration:none;">
+                            <span style="width:8px;height:8px;border-radius:50%;background:#10b981;box-shadow:0 0 8px #10b981;display:inline-block;"></span>
+                            <span data-key="badgeLiveApp">Live App</span>
+                        </a>
+                        <div style="text-align:center;color:rgba(255,255,255,0.9);">
+                            <i class="fas fa-code" style="font-size:3.2rem;color:#a78bfa;filter:drop-shadow(0 0 18px rgba(124,58,237,0.45));"></i>
+                            <div style="margin-top:0.6rem;font-size:0.85rem;font-weight:600;letter-spacing:0.5px;color:#cbd5e1;">FastAPI + Next.js + Docker</div>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://uq2tn5flb5236qfdc1uz7fn1.72.62.148.31.sslip.io/" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="Open Live Platform" title="Open Live Platform" style="background:linear-gradient(135deg, #059669 0%, #10b981 100%);"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category" data-key="projCodeCat">Product Engineering • EdTech</span>
+                        <h4 class="project-title" data-key="projCodeTitle">Code Belaraby — E-Learning Platform</h4>
+                        <div class="project-desc-block">
+                            <p class="project-desc-item" data-key="projCodeChallenge"><strong>Challenge:</strong> Egyptian high-school students lacked an Arabic RTL coding platform with safe sandboxed code execution and local payment workflows.</p>
+                            <p class="project-desc-item" data-key="projCodeSolution"><strong>Solution:</strong> Production-ready Arabic RTL learning platform featuring encrypted video, Monaco code editor, isolated Judge0 grading, and receipt verification.</p>
+                            <p class="project-desc-item" data-key="projCodeBuilt"><strong>What I Built:</strong> FastAPI + PostgreSQL + Alembic backend, Next.js frontend, automated lesson unlocking (80% video + 70% quiz), InstaPay/Vodafone Cash review, and Pytest + Playwright E2E suites.</p>
+                            <p class="project-desc-item" data-key="projCodeOutcome"><strong>Outcome / Value:</strong> Engineered a full Docker + Nginx deployable EdTech architecture with automated CI/CD and comprehensive documentation.</p>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">FastAPI</span>
+                            <span class="tech-tag">Next.js</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">Docker</span>
+                            <span class="tech-tag">Monaco / Judge0</span>
+                            <span class="tech-tag">Playwright</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 8: Al-Aseel Coffee (بن الأصيل) — POS, E-Commerce & WhatsApp -->
+                <div class="project-card animate-on-scroll fade-in-up" data-category="fullstack">
+                    <div class="project-img-container" style="background:linear-gradient(135deg, #451a03 0%, #1c1917 60%, #0f172a 100%);display:flex;align-items:center;justify-content:center;position:relative;">
+                        <a href="https://al-aseel.72.62.148.31.sslip.io/shop" target="_blank" rel="noopener noreferrer"
+                           style="position:absolute;top:12px;left:12px;z-index:2;font-size:0.78rem;font-weight:700;padding:0.3rem 0.75rem;border-radius:1rem;background:rgba(10,10,26,0.88);backdrop-filter:blur(6px);border:1px solid rgba(16,185,129,0.5);color:#34d399;display:flex;align-items:center;gap:0.45rem;text-decoration:none;">
+                            <span style="width:8px;height:8px;border-radius:50%;background:#10b981;box-shadow:0 0 8px #10b981;display:inline-block;"></span>
+                            <span data-key="badgeLiveApp">Live App</span>
+                        </a>
+                        <div style="text-align:center;color:rgba(255,255,255,0.9);">
+                            <i class="fas fa-mug-hot" style="font-size:3.2rem;color:#fbbf24;filter:drop-shadow(0 0 18px rgba(245,158,11,0.45));"></i>
+                            <div style="margin-top:0.6rem;font-size:0.85rem;font-weight:600;letter-spacing:0.5px;color:#cbd5e1;">Next.js + Electron POS + WhatsApp</div>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://al-aseel.72.62.148.31.sslip.io/shop" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="Open Live Storefront" title="Open Live Storefront" style="background:linear-gradient(135deg, #059669 0%, #10b981 100%);"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category" data-key="projAseelCat">E-Commerce &amp; POS Ecosystem</span>
+                        <h4 class="project-title" data-key="projAseelTitle">Al-Aseel Coffee — Storefront &amp; POS</h4>
+                        <div class="project-desc-block">
+                            <p class="project-desc-item" data-key="projAseelChallenge"><strong>Challenge:</strong> An active coffee brand needed a unified online storefront, desktop POS for branch sales, and automated WhatsApp order intake.</p>
+                            <p class="project-desc-item" data-key="projAseelSolution"><strong>Solution:</strong> Built an integrated digital commerce suite linking a Next.js + Drizzle ORM web app, Electron desktop POS, WhatsApp ordering, and AI product visuals.</p>
+                            <p class="project-desc-item" data-key="projAseelBuilt"><strong>What I Built:</strong> PostgreSQL schema (products, variants, orders, reviews), Electron Windows POS app, WhatsApp checkout integration, and AI-generated brand photography.</p>
+                            <p class="project-desc-item" data-key="projAseelOutcome"><strong>Outcome / Value:</strong> Powers daily online and in-store operations with consistent branding and streamlined order tracking.</p>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Next.js</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">Drizzle ORM</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">Electron POS</span>
+                            <span class="tech-tag">WhatsApp API</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 9: Cottonil Commercial & ERP Data Analytics -->
+                <div class="project-card animate-on-scroll fade-in-up" data-category="data">
+                    <div class="project-img-container" style="background:linear-gradient(135deg, #0c4a6e 0%, #0f172a 60%, #1e1b4b 100%);display:flex;align-items:center;justify-content:center;position:relative;">
+                        <span style="position:absolute;top:12px;left:12px;z-index:2;font-size:0.78rem;font-weight:700;padding:0.3rem 0.75rem;border-radius:1rem;background:rgba(10,10,26,0.88);backdrop-filter:blur(6px);border:1px solid rgba(6,182,212,0.45);color:var(--accent-cyan);display:flex;align-items:center;gap:0.4rem;">
+                            <i class="fas fa-boxes-stacked"></i> <span data-key="badgeCommercialData">Commercial ERP</span>
+                        </span>
+                        <div style="text-align:center;color:rgba(255,255,255,0.9);">
+                            <i class="fas fa-file-invoice-dollar" style="font-size:3.2rem;color:#38bdf8;filter:drop-shadow(0 0 18px rgba(56,189,248,0.45));"></i>
+                            <div style="margin-top:0.6rem;font-size:0.85rem;font-weight:600;letter-spacing:0.5px;color:#cbd5e1;">Python + Excel + HTML Reports</div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category" data-key="projCottonCat">Commercial &amp; Retail Analytics</span>
+                        <h4 class="project-title" data-key="projCottonTitle">Cottonil Commercial &amp; ERP Analytics</h4>
+                        <div class="project-desc-block">
+                            <p class="project-desc-item" data-key="projCottonChallenge"><strong>Challenge:</strong> Fragmented Arabic ERP exports across sales, purchasing, inventory stocktaking, and supplier ledgers made margin &amp; stock tracking slow.</p>
+                            <p class="project-desc-item" data-key="projCottonSolution"><strong>Solution:</strong> Consolidated Python &amp; Excel data pipeline cleaning and reconciling net sales, item movement, and supplier account statements.</p>
+                            <p class="project-desc-item" data-key="projCottonBuilt"><strong>What I Built:</strong> Automated cleaning scripts and interactive Excel/HTML reports covering gross vs. net sales (pre/post discount), stocktaking, and supplier balances.</p>
+                            <p class="project-desc-item" data-key="projCottonOutcome"><strong>Outcome / Value:</strong> Delivered unified commercial visibility across inventory turnover, discount impact, and vendor payables.</p>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Pandas</span>
+                            <span class="tech-tag">Advanced Excel</span>
+                            <span class="tech-tag">ERP Analytics</span>
+                            <span class="tech-tag">HTML Reporting</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 10: Shoplifting Detection System (YOLOv8) -->
+                <div class="project-card animate-on-scroll fade-in-up" data-category="ml">
+                    <div class="project-img-container" style="background:linear-gradient(135deg, #4c1d95 0%, #0f172a 60%, #1e293b 100%);display:flex;align-items:center;justify-content:center;position:relative;">
+                        <span style="position:absolute;top:12px;left:12px;z-index:2;font-size:0.78rem;font-weight:700;padding:0.3rem 0.75rem;border-radius:1rem;background:rgba(10,10,26,0.88);backdrop-filter:blur(6px);border:1px solid rgba(236,72,153,0.45);color:#f472b6;display:flex;align-items:center;gap:0.4rem;">
+                            <i class="fas fa-eye"></i> <span data-key="badgeCompVision">Computer Vision</span>
+                        </span>
+                        <div style="text-align:center;color:rgba(255,255,255,0.9);">
+                            <i class="fas fa-video" style="font-size:3.2rem;color:#f472b6;filter:drop-shadow(0 0 18px rgba(236,72,153,0.45));"></i>
+                            <div style="margin-top:0.6rem;font-size:0.85rem;font-weight:600;letter-spacing:0.5px;color:#cbd5e1;">YOLOv8 + Dockerized Inference</div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category" data-key="projYoloCat">Computer Vision • University</span>
+                        <h4 class="project-title" data-key="projYoloTitle">Shoplifting Detection Using YOLOv8</h4>
+                        <div class="project-desc-block">
+                            <p class="project-desc-item" data-key="projYoloChallenge"><strong>Challenge:</strong> Manual CCTV monitoring in retail stores misses suspicious shoplifting events and cannot scale across multiple camera feeds.</p>
+                            <p class="project-desc-item" data-key="projYoloSolution"><strong>Solution:</strong> Automated computer vision detection pipeline powered by YOLOv8 to identify shoplifting behaviors in video streams.</p>
+                            <p class="project-desc-item" data-key="projYoloBuilt"><strong>What I Built:</strong> Configurable YOLOv8 inference pipeline (`run.py`) containerized with a non-root `Dockerfile` and `docker-compose.yml` for reproducible deployment.</p>
+                            <p class="project-desc-item" data-key="projYoloOutcome"><strong>Outcome / Value:</strong> Demonstrated real-time automated surveillance alerting with portable container-ready architecture.</p>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">YOLOv8</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">OpenCV</span>
+                            <span class="tech-tag">Docker</span>
+                            <span class="tech-tag">Computer Vision</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 11: Customer Churn & Value Prediction Suite -->
+                <div class="project-card animate-on-scroll fade-in-up" data-category="ml">
+                    <div class="project-img-container" style="background:linear-gradient(135deg, #1e3a8a 0%, #0f172a 60%, #312e81 100%);display:flex;align-items:center;justify-content:center;position:relative;">
+                        <span style="position:absolute;top:12px;left:12px;z-index:2;font-size:0.78rem;font-weight:700;padding:0.3rem 0.75rem;border-radius:1rem;background:rgba(10,10,26,0.88);backdrop-filter:blur(6px);border:1px solid rgba(79,70,229,0.5);color:#818cf8;display:flex;align-items:center;gap:0.4rem;">
+                            <i class="fas fa-brain"></i> <span data-key="badgeMLSuite">Dual ML Pipeline</span>
+                        </span>
+                        <div style="text-align:center;color:rgba(255,255,255,0.9);">
+                            <i class="fas fa-users-gear" style="font-size:3.2rem;color:#818cf8;filter:drop-shadow(0 0 18px rgba(129,140,248,0.45));"></i>
+                            <div style="margin-top:0.6rem;font-size:0.85rem;font-weight:600;letter-spacing:0.5px;color:#cbd5e1;">XGBoost + NN + Streamlit</div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category" data-key="projCustCat">Applied Machine Learning</span>
+                        <h4 class="project-title" data-key="projCustTitle">Customer Repurchase &amp; Value ML Suite</h4>
+                        <div class="project-desc-block">
+                            <p class="project-desc-item" data-key="projCustChallenge"><strong>Challenge:</strong> E-commerce teams need to predict both whether a customer will buy again and their expected next order value simultaneously.</p>
+                            <p class="project-desc-item" data-key="projCustSolution"><strong>Solution:</strong> Dual Classification (`Will_Buy_Again`) and Regression (`Next_Order_Value`) ML suite benchmarked across multiple model families.</p>
+                            <p class="project-desc-item" data-key="projCustBuilt"><strong>What I Built:</strong> Scikit-learn, XGBoost, Neural Network, and Naive Bayes pipelines with GridSearchCV tuning, Joblib persistence, and an interactive Streamlit dashboard.</p>
+                            <p class="project-desc-item" data-key="projCustOutcome"><strong>Outcome / Value:</strong> Enables targeted retention campaigns and revenue forecasting from a single unified interface.</p>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">XGBoost</span>
+                            <span class="tech-tag">Scikit-learn</span>
+                            <span class="tech-tag">Neural Networks</span>
+                            <span class="tech-tag">Streamlit</span>
+                            <span class="tech-tag">GridSearchCV</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 12: Omer Shop Management & POS System -->
+                <div class="project-card animate-on-scroll fade-in-up" data-category="fullstack">
+                    <div class="project-img-container" style="background:linear-gradient(135deg, #0f172a 0%, #164e63 60%, #0f172a 100%);display:flex;align-items:center;justify-content:center;position:relative;">
+                        <a href="https://o7to5d1nmhjqaammpchd9vqa.72.62.148.31.sslip.io" target="_blank" rel="noopener noreferrer"
+                           style="position:absolute;top:12px;left:12px;z-index:2;font-size:0.78rem;font-weight:700;padding:0.3rem 0.75rem;border-radius:1rem;background:rgba(10,10,26,0.88);backdrop-filter:blur(6px);border:1px solid rgba(16,185,129,0.5);color:#34d399;display:flex;align-items:center;gap:0.45rem;text-decoration:none;">
+                            <span style="width:8px;height:8px;border-radius:50%;background:#10b981;box-shadow:0 0 8px #10b981;display:inline-block;"></span>
+                            <span data-key="badgeLiveApp">Live App</span>
+                        </a>
+                        <div style="text-align:center;color:rgba(255,255,255,0.9);">
+                            <i class="fas fa-shop" style="font-size:3.2rem;color:#22d3ee;filter:drop-shadow(0 0 18px rgba(34,211,238,0.45));"></i>
+                            <div style="margin-top:0.6rem;font-size:0.85rem;font-weight:600;letter-spacing:0.5px;color:#cbd5e1;">React + Express + SQL.js</div>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://o7to5d1nmhjqaammpchd9vqa.72.62.148.31.sslip.io" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="Open Live System" title="Open Live System" style="background:linear-gradient(135deg, #059669 0%, #10b981 100%);"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category" data-key="projOmerCat">Client Software • Retail POS</span>
+                        <h4 class="project-title" data-key="projOmerTitle">Omer Shop Management &amp; POS System</h4>
+                        <div class="project-desc-block">
+                            <p class="project-desc-item" data-key="projOmerChallenge"><strong>Challenge:</strong> A local retail shop needed an Arabic RTL desktop/web system to track daily sales, machine operations, and employee loans without cloud complexity.</p>
+                            <p class="project-desc-item" data-key="projOmerSolution"><strong>Solution:</strong> Self-contained Client/Server Arabic RTL shop management system with embedded SQL storage, JWT auth, and Excel export.</p>
+                            <p class="project-desc-item" data-key="projOmerBuilt"><strong>What I Built:</strong> React + TypeScript frontend, Express + SQL.js backend, XLSX financial exports, and automated E2E &amp; financial verification tests.</p>
+                            <p class="project-desc-item" data-key="projOmerOutcome"><strong>Outcome / Value:</strong> Replaced paper ledgers with audited daily financial tracking and zero-setup local deployment.</p>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Express</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">SQL.js</span>
+                            <span class="tech-tag">JWT</span>
+                            <span class="tech-tag">XLSX</span>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -561,6 +852,8 @@
                         <span class="tech-tag">Model Evaluation</span>
                         <span class="tech-tag">XGBoost</span>
                         <span class="tech-tag">LightGBM</span>
+                        <span class="tech-tag">YOLOv8</span>
+                        <span class="tech-tag">Computer Vision</span>
                     </div>
                 </div>
 
@@ -577,6 +870,7 @@
                         <span class="tech-tag">API Integration</span>
                         <span class="tech-tag">LLM Integration</span>
                         <span class="tech-tag">AI Agents</span>
+                        <span class="tech-tag">RAG</span>
                         <span class="tech-tag">Prompt Engineering</span>
                         <span class="tech-tag">Python Scripting</span>
                     </div>
@@ -592,10 +886,12 @@
                     <div class="project-tech">
                         <span class="tech-tag">Git</span>
                         <span class="tech-tag">GitHub</span>
+                        <span class="tech-tag">FastAPI</span>
+                        <span class="tech-tag">Next.js</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">Docker</span>
                         <span class="tech-tag">Streamlit</span>
                         <span class="tech-tag">Jupyter Notebook</span>
-                        <span class="tech-tag">VS Code</span>
-                        <span class="tech-tag">Data Cleaning</span>
                         <span class="tech-tag">ETL</span>
                     </div>
                 </div>
@@ -634,6 +930,10 @@
                     <li style="display:flex;align-items:flex-start;gap:0.75rem;">
                         <i class="fas fa-check-circle" style="color:var(--accent-cyan);margin-top:4px;font-size:1.1rem;flex-shrink:0;"></i>
                         <span data-key="expPoint3"><strong>Workflow Automation & AI Integration:</strong> Building automated data pipelines and n8n workflows integrated with LLMs and business APIs to eliminate repetitive tasks.</span>
+                    </li>
+                    <li style="display:flex;align-items:flex-start;gap:0.75rem;">
+                        <i class="fas fa-check-circle" style="color:var(--accent-cyan);margin-top:4px;font-size:1.1rem;flex-shrink:0;"></i>
+                        <span data-key="expPoint4"><strong>Full-Stack &amp; POS Systems Delivery:</strong> Engineering production web platforms, Electron POS apps, and retail management systems (FastAPI, Next.js, PostgreSQL, Flutter) for brands and local businesses.</span>
                     </li>
                 </ul>
             </div>
@@ -847,7 +1147,7 @@
                             <img src="images/client-ali.png" alt="Client Ali S." loading="lazy" width="48" height="48">
                         </div>
                         <div class="testimonial-info">
-                            <h4 class="client-name" data-key="review1Author">.Ali S</h4>
+                            <h4 class="client-name" data-key="review1Author"><span dir="ltr">Ali S.</span></h4>
                             <span class="client-service" data-key="review1Service"><i class="fas fa-network-wired"></i> n8n Task Automation</span>
                         </div>
                     </div>
@@ -874,7 +1174,7 @@
                             <img src="images/client-mostafa.png" alt="Client Mostafa S." loading="lazy" width="48" height="48">
                         </div>
                         <div class="testimonial-info">
-                            <h4 class="client-name" data-key="review4Author">.Mostafa S</h4>
+                            <h4 class="client-name" data-key="review4Author"><span dir="ltr">Mostafa S.</span></h4>
                             <span class="client-service" data-key="review4Service"><i class="fas fa-chart-pie"></i> Power BI Data Analysis</span>
                         </div>
                     </div>
@@ -901,7 +1201,7 @@
                             <img src="images/client-adeeb.png" alt="Client Adeeb T." loading="lazy" width="48" height="48">
                         </div>
                         <div class="testimonial-info">
-                            <h4 class="client-name" data-key="review6Author">.Adeeb T</h4>
+                            <h4 class="client-name" data-key="review6Author"><span dir="ltr">Adeeb T.</span></h4>
                             <span class="client-service" data-key="review6Service"><i class="fas fa-file-powerpoint"></i> Executive Presentation Design</span>
                         </div>
                     </div>
@@ -1214,6 +1514,11 @@
                 navEducation: "Education",
                 navWhyMe: "Why Me",
                 navContact: "Contact",
+                navCV: '<i class="fas fa-file-arrow-down"></i> CV',
+                proof1: "Documented Projects",
+                proof2: "Live Deployed Apps",
+                proof3: "Khamsat Rating",
+                proof4: "Client Deliveries",
 
                 // 1. Hero
                 heroGreeting: "👋 Hello, I'm",
@@ -1261,6 +1566,19 @@
                 projectsTitle: "Featured Work",
                 projectsSubtitle: "Selected projects demonstrating how I apply data analysis, machine learning, and automation to real-world problems.",
                 badgeLiveApp: "Live App",
+                filterAll: "All Projects (12)",
+                filterData: "Data & BI",
+                filterML: "ML & Computer Vision",
+                filterAuto: "AI, RAG & Automation",
+                filterFullstack: "Full-Stack & POS",
+                badgeGradProj: "Graduation Project",
+                badgeClientKSA: "Client • Saudi Arabia",
+                badgeFullStack: "Production Full-Stack",
+                badgeBrandPartner: "Active Brand",
+                badgeCommercialData: "Commercial ERP",
+                badgeCompVision: "Computer Vision",
+                badgeMLSuite: "Dual ML Pipeline",
+                badgeClientSys: "Client System",
 
                 // Project 1: ApexML
                 projApexCat: "Machine Learning & AutoML",
@@ -1295,6 +1613,70 @@
                 projERBuilt: "<strong>What I Built:</strong> 4-page structured report suite (Monthly View, Consolidated Overview, Patient Details, and Summary Takeaways) featuring hourly intake heatmaps.",
                 projEROutcome: "<strong>Outcome / Value:</strong> Pinpointed peak intake windows (averaging 34.1 min wait time), enabling clinical management to align medical staff shifts with actual surge hours.",
 
+                // Project 5: Smart Museum
+                projMuseumCat: "Graduation Project • AI & Mobile",
+                projMuseumTitle: "Smart Museum & Tour Guide + RAG AI",
+                projMuseumChallenge: "<strong>Challenge:</strong> Static museum plaques and generic audio guides lack personalization, real-time Q&A, and visitor engagement tracking.",
+                projMuseumSolution: "<strong>Solution:</strong> Multi-platform smart museum ecosystem combining a Flutter mobile app, React/Vite web guide, FastAPI + MongoDB backend, and an Advanced RAG FAQ bot.",
+                projMuseumBuilt: "<strong>What I Built:</strong> QR exhibit scanner, TTS audio narration, museum passport & gamification engine, JWT auth, and Gemini/RAG grounded Q&A.",
+                projMuseumOutcome: "<strong>Outcome / Value:</strong> Delivered a complete end-to-end graduation system uniting mobile UX, backend analytics, and retrieval-augmented AI.",
+
+                // Project 6: Saudi Hospital BI
+                projKsaCat: "Client BI • Healthcare (KSA)",
+                projKsaTitle: "Hospital Physician & Revenue BI Suite",
+                projKsaChallenge: "<strong>Challenge:</strong> Hospital leadership in Saudi Arabia needed daily visibility into physician productivity, shift utilization, and revenue across payment channels.",
+                projKsaSolution: "<strong>Solution:</strong> Custom Power BI Semantic Model & multi-page executive report tracking daily physician performance and clinical revenue.",
+                projKsaBuilt: "<strong>What I Built:</strong> DAX measures for Cash/Insurance/Credit/License revenue, Morning vs. Evening shift income, New vs. Returning patients, Patients/Hour, and ER volume.",
+                projKsaOutcome: "<strong>Outcome / Value:</strong> Replaced fragmented daily sheets with real-time executive KPIs for hospital management decision-making.",
+
+                // Project 7: Code Belaraby
+                projCodeCat: "Product Engineering • EdTech",
+                projCodeTitle: "Code Belaraby — E-Learning Platform",
+                projCodeChallenge: "<strong>Challenge:</strong> Egyptian high-school students lacked an Arabic RTL coding platform with safe sandboxed code execution and local payment workflows.",
+                projCodeSolution: "<strong>Solution:</strong> Production-ready Arabic RTL learning platform featuring encrypted video, Monaco code editor, isolated Judge0 grading, and receipt verification.",
+                projCodeBuilt: "<strong>What I Built:</strong> FastAPI + PostgreSQL + Alembic backend, Next.js frontend, automated lesson unlocking (80% video + 70% quiz), InstaPay/Vodafone Cash review, and Pytest + Playwright E2E suites.",
+                projCodeOutcome: "<strong>Outcome / Value:</strong> Engineered a full Docker + Nginx deployable EdTech architecture with automated CI/CD and comprehensive documentation.",
+
+                // Project 8: Al-Aseel Coffee
+                projAseelCat: "E-Commerce & POS Ecosystem",
+                projAseelTitle: "Al-Aseel Coffee — Storefront & POS",
+                projAseelChallenge: "<strong>Challenge:</strong> An active coffee brand needed a unified online storefront, desktop POS for branch sales, and automated WhatsApp order intake.",
+                projAseelSolution: "<strong>Solution:</strong> Built an integrated digital commerce suite linking a Next.js + Drizzle ORM web app, Electron desktop POS, WhatsApp ordering, and AI product visuals.",
+                projAseelBuilt: "<strong>What I Built:</strong> PostgreSQL schema (products, variants, orders, reviews), Electron Windows POS app, WhatsApp checkout integration, and AI-generated brand photography.",
+                projAseelOutcome: "<strong>Outcome / Value:</strong> Powers daily online and in-store operations with consistent branding and streamlined order tracking.",
+
+                // Project 9: Cottonil
+                projCottonCat: "Commercial & Retail Analytics",
+                projCottonTitle: "Cottonil Commercial & ERP Analytics",
+                projCottonChallenge: "<strong>Challenge:</strong> Fragmented Arabic ERP exports across sales, purchasing, inventory stocktaking, and supplier ledgers made margin & stock tracking slow.",
+                projCottonSolution: "<strong>Solution:</strong> Consolidated Python & Excel data pipeline cleaning and reconciling net sales, item movement, and supplier account statements.",
+                projCottonBuilt: "<strong>What I Built:</strong> Automated cleaning scripts and interactive Excel/HTML reports covering gross vs. net sales (pre/post discount), stocktaking, and supplier balances.",
+                projCottonOutcome: "<strong>Outcome / Value:</strong> Delivered unified commercial visibility across inventory turnover, discount impact, and vendor payables.",
+
+                // Project 10: YOLOv8 Shoplifting
+                projYoloCat: "Computer Vision • University",
+                projYoloTitle: "Shoplifting Detection Using YOLOv8",
+                projYoloChallenge: "<strong>Challenge:</strong> Manual CCTV monitoring in retail stores misses suspicious shoplifting events and cannot scale across multiple camera feeds.",
+                projYoloSolution: "<strong>Solution:</strong> Automated computer vision detection pipeline powered by YOLOv8 to identify shoplifting behaviors in video streams.",
+                projYoloBuilt: "<strong>What I Built:</strong> Configurable YOLOv8 inference pipeline (run.py) containerized with a non-root Dockerfile and docker-compose.yml for reproducible deployment.",
+                projYoloOutcome: "<strong>Outcome / Value:</strong> Demonstrated real-time automated surveillance alerting with portable container-ready architecture.",
+
+                // Project 11: Customer ML
+                projCustCat: "Applied Machine Learning",
+                projCustTitle: "Customer Repurchase & Value ML Suite",
+                projCustChallenge: "<strong>Challenge:</strong> E-commerce teams need to predict both whether a customer will buy again and their expected next order value simultaneously.",
+                projCustSolution: "<strong>Solution:</strong> Dual Classification (Will_Buy_Again) and Regression (Next_Order_Value) ML suite benchmarked across multiple model families.",
+                projCustBuilt: "<strong>What I Built:</strong> Scikit-learn, XGBoost, Neural Network, and Naive Bayes pipelines with GridSearchCV tuning, Joblib persistence, and an interactive Streamlit dashboard.",
+                projCustOutcome: "<strong>Outcome / Value:</strong> Enables targeted retention campaigns and revenue forecasting from a single unified interface.",
+
+                // Project 12: Omer Shop
+                projOmerCat: "Client Software • Retail POS",
+                projOmerTitle: "Omer Shop, POS & E-Wallets System",
+                projOmerChallenge: "<strong>Challenge:</strong> A local retail shop needed an Arabic RTL system to track Fawry/Aman payment machines, Vodafone Cash & InstaPay wallets, cashbox liquidity, and customer advances.",
+                projOmerSolution: "<strong>Solution:</strong> Self-contained Client/Server Arabic RTL management dashboard with live liquidity KPIs, 7-day sales/profit charts, JWT auth, and Excel export.",
+                projOmerBuilt: "<strong>What I Built:</strong> React + TypeScript frontend, Express + SQL.js backend, one-tap wallet/machine transfers, XLSX financial exports, and automated E2E & financial tests.",
+                projOmerOutcome: "<strong>Outcome / Value:</strong> Replaced paper ledgers with real-time audited liquidity, daily profit tracking, and live web deployment.",
+
                 // 6. Skills
                 skillsTitle: "Skills & Technologies",
                 skillsSubtitle: "A focused, practical stack built for reliable analysis, clear reporting, and intelligent automation.",
@@ -1317,6 +1699,7 @@
                 expPoint1: "<strong>Executive Business Intelligence:</strong> Designing intuitive Power BI and Excel dashboards with custom DAX calculations that replace manual spreadsheets with clear KPI visibility.",
                 expPoint2: "<strong>Data Transformation & Modeling:</strong> Cleaning, structuring, and modeling multi-source datasets using SQL and Python to build dependable reporting foundations.",
                 expPoint3: "<strong>Workflow Automation & AI Integration:</strong> Building automated data pipelines and n8n workflows integrated with LLMs and business APIs to eliminate repetitive tasks.",
+                expPoint4: "<strong>Full-Stack & POS Systems Delivery:</strong> Engineering production web platforms, Electron POS apps, and retail management systems (FastAPI, Next.js, PostgreSQL, Flutter) for brands and local businesses.",
 
                 // 8. Education & Training
                 eduSectionTitle: "Education & Training",
@@ -1416,6 +1799,11 @@
                 navEducation: "التعليم",
                 navWhyMe: "لماذا تختارني؟",
                 navContact: "تواصل معي",
+                navCV: '<i class="fas fa-file-arrow-down"></i> السيرة الذاتية',
+                proof1: "مشروع موثق",
+                proof2: "تطبيقات تعمل لايف",
+                proof3: "تقييم خمسات",
+                proof4: "تسليمات عملاء",
 
                 // 1. Hero
                 heroGreeting: "👋 مرحباً، أنا",
@@ -1463,6 +1851,19 @@
                 projectsTitle: "أبرز المشاريع",
                 projectsSubtitle: "مشاريع منتقاة توضح التطبيق العملي لتحليل البيانات، وتعلم الآلة، والأتمتة الذكية في حل تحديات واقعية.",
                 badgeLiveApp: "تطبيق حي",
+                filterAll: "كل المشاريع (12)",
+                filterData: "تحليل البيانات و BI",
+                filterML: "تعلم الآلة والرؤية الحاسوبية",
+                filterAuto: "الذكاء الاصطناعي والأتمتة",
+                filterFullstack: "تطوير الأنظمة و POS",
+                badgeGradProj: "مشروع التخرج",
+                badgeClientKSA: "عميل • السعودية",
+                badgeFullStack: "منصة إنتاجية متكاملة",
+                badgeBrandPartner: "علامة تجارية نشطة",
+                badgeCommercialData: "تحليل ERP تجاري",
+                badgeCompVision: "رؤية حاسوبية",
+                badgeMLSuite: "منظومة ML مزدوجة",
+                badgeClientSys: "نظام عميل",
 
                 // Project 1: ApexML
                 projApexCat: "تعلم الآلة والذكاء الاصطناعي",
@@ -1497,6 +1898,70 @@
                 projERBuilt: "<strong>ما قمت ببنائه:</strong> تقرير تحليلي من 4 صفحات (المشهد الشهري، الأداء التجميعي، تفاصيل الحالات، وخلاصة التوصيات) مع خرائط حرارية لساعات التدفق.",
                 projEROutcome: "<strong>الأثر والقيمة:</strong> تحديد ساعات الذروة بدقة (بمتوسط انتظار 34.1 دقيقة)، مما مكن الإدارة الطبية من تنظيم نوبات الأطقم الطبية بما يتناسب مع فترات الضغط.",
 
+                // Project 5: Smart Museum
+                projMuseumCat: "مشروع التخرج • الذكاء الاصطناعي والموبايل",
+                projMuseumTitle: "دليل المتحف الذكي ومساعد RAG",
+                projMuseumChallenge: "<strong>التحدي:</strong> اللوحات التقليدية والأدلة الصوتية الثابتة في المتاحف تفتقد للتخصيص والإجابة الفورية على أسئلة الزوار.",
+                projMuseumSolution: "<strong>الحل:</strong> منظومة متحف ذكية متعددة المنصات تجمع تطبيق Flutter وواجهة React/Vite وخادم FastAPI + MongoDB وبوت RAG متقدم.",
+                projMuseumBuilt: "<strong>ما قمت ببنائه:</strong> ماسح QR للمعروضات، سرد صوتي TTS، نظام جواز سفر المتحف والمكافآت، مصادقة JWT، وبوت أسئلة مدعوم بـ Gemini و RAG.",
+                projMuseumOutcome: "<strong>الأثر والقيمة:</strong> تسليم مشروع تخرج متكامل يدمج تجربة الموبايل مع تحليلات الزوار والذكاء الاصطناعي التوليدي.",
+
+                // Project 6: Saudi Hospital BI
+                projKsaCat: "ذكاء أعمال • قطاع الصحة (السعودية)",
+                projKsaTitle: "منظومة BI لأداء الأطباء وإيرادات المستشفى",
+                projKsaChallenge: "<strong>التحدي:</strong> احتاجت إدارة مستشفى خاص بالسعودية لرؤية يومية دقيقة لإنتاجية الأطباء وإشغال الفترات وتوزيع الإيرادات.",
+                projKsaSolution: "<strong>الحل:</strong> بناء Semantic Model وتقرير تنفيذي بـ Power BI لمتابعة الأداء اليومي للطبيب وإيرادات العيادات والطوارئ.",
+                projKsaBuilt: "<strong>ما قمت ببنائه:</strong> مقاييس DAX لإيرادات الكاش والتأمين والآجل والرخص، مقارنة الفترة الصباحية بالمسائية، المرضى الجدد مقابل المراجعين، ومعدل المرضى بالساعة.",
+                projKsaOutcome: "<strong>الأثر والقيمة:</strong> استبدال الملفات اليومية المتفرقة بمؤشرات أداء تنفيذية فورية تدعم قرارات الإدارة العليا.",
+
+                // Project 7: Code Belaraby
+                projCodeCat: "هندسة برمجيات • منصة تعليمية",
+                projCodeTitle: "منصة كود بالعربي — للتعليم التفاعلي",
+                projCodeChallenge: "<strong>التحدي:</strong> غياب منصة برمجة عربية RTL لطلاب الثانوية توفر بيئة تنفيذ كود آمنة مع التحقق من الدفع المحلي.",
+                projCodeSolution: "<strong>الحل:</strong> منصة تعليمية متكاملة (Production-ready) تدعم الفيديو المشفر، محرر Monaco، تصحيح Judge0 المعزول، ومراجعة الإيصالات.",
+                projCodeBuilt: "<strong>ما قمت ببنائه:</strong> باك إند FastAPI + PostgreSQL + Alembic، واجهة Next.js، فتح الدروس تلقائياً (80% فيديو + 70% اختبار)، مراجعة InstaPay/Vodafone Cash، واختبارات Pytest و Playwright.",
+                projCodeOutcome: "<strong>الأثر والقيمة:</strong> بنية إنتاجية متكاملة جاهزة للنشر عبر Docker و Nginx مع توثيق معماري واختبارات شاملة.",
+
+                // Project 8: Al-Aseel Coffee
+                projAseelCat: "تجارة إلكترونية ونظام نقاط بيع",
+                projAseelTitle: "بن الأصيل — متجر إلكتروني ونظام POS",
+                projAseelChallenge: "<strong>التحدي:</strong> علامة تجارية نشطة للقهوة احتاجت لمتجر إلكتروني موحد، ونظام كاشير للفرع، وتكامل لطلبات واتساب.",
+                projAseelSolution: "<strong>الحل:</strong> بناء منظومة رقمية متكاملة تربط متجر Next.js + Drizzle ORM مع تطبيق Electron POS، وتكامل واتساب، وصور منتجات بالذكاء الاصطناعي.",
+                projAseelBuilt: "<strong>ما قمت ببنائه:</strong> قاعدة بيانات PostgreSQL للمنتجات والطلبات والتقييمات، تطبيق كاشير Electron لسطح المكتب، وتصميم صور الهوية بالـ AI.",
+                projAseelOutcome: "<strong>الأثر والقيمة:</strong> تشغيل المبيعات الأونلاين والفرع بهوية متسقة ومتابعة فورية للطلبات.",
+
+                // Project 9: Cottonil
+                projCottonCat: "تحليل بيانات تجارية و ERP",
+                projCottonTitle: "تحليلات بيانات قطونيل التجارية",
+                projCottonChallenge: "<strong>التحدي:</strong> تشتت تقارير الـ ERP العربية بين المبيعات والمشتريات وجرد المخزون وكشوف حسابات الموردين.",
+                projCottonSolution: "<strong>الحل:</strong> مسار معالجة بيانات بـ Python و Excel لتنظيف ومطابقة صافي المبيعات وحركة الأصناف وأرصدة الموردين.",
+                projCottonBuilt: "<strong>ما قمت ببنائه:</strong> سكربتات تنظيف مؤتمتة وتقارير Excel و HTML تغطي المبيعات قبل وبعد الخصم، الجرد، وحركة الأصناف.",
+                projCottonOutcome: "<strong>الأثر والقيمة:</strong> توفير رؤية تجارية موحدة لمعدل دوران المخزون وأثر الخصومات ومستحقات الموردين.",
+
+                // Project 10: YOLOv8 Shoplifting
+                projYoloCat: "رؤية حاسوبية • مشروع جامعي",
+                projYoloTitle: "كشف السرقة في المتاجر بـ YOLOv8",
+                projYoloChallenge: "<strong>التحدي:</strong> المراقبة اليدوية لكاميرات المتاجر لا تكتشف حالات السرقة لحظياً ولا تواكب تعدد الكاميرات.",
+                projYoloSolution: "<strong>الحل:</strong> نظام رؤية حاسوبية مؤتمت يعتمد على YOLOv8 لرصد سلوكيات السرقة في بث الفيديو.",
+                projYoloBuilt: "<strong>ما قمت ببنائه:</strong> خط استدلال YOLOv8 قابل للتخصيص مغلف داخل Docker و Docker Compose للتشغيل السريع والمعزول.",
+                projYoloOutcome: "<strong>الأثر والقيمة:</strong> إثبات فعالية التنبيه المؤتمت في المراقبة التجارية عبر حاوية تشغيل محمولة.",
+
+                // Project 11: Customer ML
+                projCustCat: "تعلم الآلة التطبيقي",
+                projCustTitle: "منظومة التنبؤ بعودة العملاء وقيمة الطلب",
+                projCustChallenge: "<strong>التحدي:</strong> احتياج فرق التجارة الإلكترونية للتنبؤ باحتمالية إعادة الشراء وقيمة الطلب القادم في نفس الوقت.",
+                projCustSolution: "<strong>الحل:</strong> منظومة ML مزدوجة للتصنيف (Will_Buy_Again) والانحدار (Next_Order_Value) بمقارنة عدة خوارزميات.",
+                projCustBuilt: "<strong>ما قمت ببنائه:</strong> نماذج Scikit-learn و XGBoost والشبكات العصبية مع GridSearchCV وحفظ Joblib ولوحة تحكم Streamlit تفاعلية.",
+                projCustOutcome: "<strong>الأثر والقيمة:</strong> تمكين حملات الاحتفاظ بالعملاء وتوقع الإيرادات من واجهة موحدة.",
+
+                // Project 12: Omer Shop
+                projOmerCat: "أنظمة عملاء • إدارة محلات",
+                projOmerTitle: "نظام عمر لإدارة المحل والماكينات والمحافظ",
+                projOmerChallenge: "<strong>التحدي:</strong> محل تجاري احتاج لنظام عربي RTL لمتابعة ماكينات الدفع (فوري/أمان)، محافظ فودافون كاش وInstaPay، سيولة الدرج، وسلف العملاء.",
+                projOmerSolution: "<strong>الحل:</strong> لوحة تحكم متكاملة Client/Server تعرض السيولة اللحظية، رسوم المبيعات والأرباح، مصادقة JWT وتصدير Excel.",
+                projOmerBuilt: "<strong>ما قمت ببنائه:</strong> واجهة React + TypeScript، خادم Express + SQL.js، مركز عمليات سريعة للتحويلات، تقارير XLSX، واختبارات E2E ومالية آلية.",
+                projOmerOutcome: "<strong>الأثر والقيمة:</strong> استبدال الدفاتر الورقية بمتابعة مالية ولحظية للسيولة والأرباح وتشغيل فعلي لايف.",
+
                 // 6. Skills
                 skillsTitle: "المهارات والتقنيات",
                 skillsSubtitle: "مجموعة أدوات مركزة وعملية مبنية لتقديم تحليلات دقيقة، تقارير واضحة، وأتمتة متقنة.",
@@ -1519,6 +1984,7 @@
                 expPoint1: "<strong>ذكاء أعمال تنفيذي:</strong> تصميم لوحات Power BI و Excel بمقاييس DAX مخصصة تنهي الاعتماد على الجداول اليدوية وتوفر متابعة فورية لمؤشرات الأداء.",
                 expPoint2: "<strong>معالجة ونمذجة البيانات:</strong> تنظيف وهيكلة مصادر البيانات المتعددة باستخدام SQL و Python لبناء أساس موثوق للتقارير والتحليلات.",
                 expPoint3: "<strong>أتمتة العمليات ودمج الذكاء الاصطناعي:</strong> بناء خطوط بيانات ومسارات n8n مؤتمتة متصلة بالنماذج اللغوية وواجهات البرمجة لإلغاء المهام المتكررة.",
+                expPoint4: "<strong>تطوير الأنظمة والمنصات المتكاملة:</strong> هندسة منصات ويب إنتاجية وتطبيقات كاشير Electron وأنظمة إدارة محلات (FastAPI, Next.js, PostgreSQL, Flutter) لعلامات تجارية وعملاء.",
 
                 // 8. Education & Training
                 eduSectionTitle: "التعليم والتدريب التخصصي",
@@ -1769,8 +2235,8 @@
         // SCROLL ANIMATIONS (INTERSECTION OBSERVER)
         // ============================================================
         const observerOptions = {
-            threshold: 0.15,
-            rootMargin: '0px 0px -50px 0px'
+            threshold: 0.05,
+            rootMargin: '0px 0px 80px 0px'
         };
 
         const observer = new IntersectionObserver((entries) => {
@@ -1788,6 +2254,26 @@
 
         document.querySelectorAll('.animate-on-scroll').forEach(el => {
             observer.observe(el);
+        });
+
+        // Project Category Filter Handler
+        const filterButtons = document.querySelectorAll('#projectFilters .filter-btn');
+        const projectCards = document.querySelectorAll('.projects-grid .project-card');
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const filter = btn.getAttribute('data-filter');
+                projectCards.forEach(card => {
+                    const cat = card.getAttribute('data-category');
+                    if (filter === 'all' || cat === filter) {
+                        card.style.display = '';
+                        card.classList.add('is-visible');
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
         });
 
         document.querySelectorAll('#about').forEach(section => {
