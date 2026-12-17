@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#052e16"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <!-- Header -->
+  <rect x="28" y="24" width="744" height="50" rx="12" fill="#0b1120" fill-opacity="0.88" stroke="#10b981" stroke-opacity="0.35"/>
+  <rect x="44" y="38" width="8" height="22" rx="4" fill="#10b981"/>
+  <text x="64" y="54" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Hospital Physician &amp; Revenue BI Suite</text>
+  <rect x="572" y="36" width="184" height="26" rx="13" fill="#064e3b" stroke="#34d399" stroke-opacity="0.5"/>
+  <text x="664" y="53" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Saudi Arabia • Power BI</text>
+
+  <!-- 4 KPI Cards -->
+  <rect x="28" y="90" width="174" height="84" rx="12" fill="#0b1120" fill-opacity="0.9" stroke="#334155"/>
+  <text x="44" y="114" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Total Daily Revenue</text>
+  <text x="44" y="144" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800">SAR 482.5K</text>
+  <text x="44" y="162" fill="#22d3ee" font-family="Segoe UI, Arial, sans-serif" font-size="10">Cash • Insurance • Credit</text>
+
+  <rect x="218" y="90" width="174" height="84" rx="12" fill="#0b1120" fill-opacity="0.9" stroke="#334155"/>
+  <text x="234" y="114" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Patients / Hour</text>
+  <text x="234" y="144" fill="#22d3ee" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800">4.6 / hr</text>
+  <text x="234" y="162" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="10">+12.4% vs Target</text>
+
+  <rect x="408" y="90" width="174" height="84" rx="12" fill="#0b1120" fill-opacity="0.9" stroke="#334155"/>
+  <text x="424" y="114" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Morning vs Evening</text>
+  <text x="424" y="144" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800">58% / 42%</text>
+  <text x="424" y="162" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="10">Shift Utilization Split</text>
+
+  <rect x="598" y="90" width="174" height="84" rx="12" fill="#0b1120" fill-opacity="0.9" stroke="#334155"/>
+  <text x="614" y="114" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">ER &amp; New Patients</text>
+  <text x="614" y="144" fill="#a78bfa" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800">1,284</text>
+  <text x="614" y="162" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="10">New 39% • Returning 61%</text>
+
+  <!-- Left Chart: Revenue by Payment Channel -->
+  <rect x="28" y="190" width="364" height="232" rx="14" fill="#0b1120" fill-opacity="0.9" stroke="#334155"/>
+  <text x="46" y="218" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Revenue by Payment Channel (DAX Model)</text>
+  <rect x="64" y="255" width="44" height="125" rx="6" fill="url(#emeraldGrad)"/>
+  <rect x="134" y="280" width="44" height="100" rx="6" fill="#06b6d4"/>
+  <rect x="204" y="315" width="44" height="65" rx="6" fill="#6366f1"/>
+  <rect x="274" y="340" width="44" height="40" rx="6" fill="#f59e0b"/>
+  <text x="86" y="398" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Insurance</text>
+  <text x="156" y="398" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Cash</text>
+  <text x="226" y="398" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Credit</text>
+  <text x="296" y="398" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Licenses</text>
+
+  <!-- Right Chart: Physician Productivity Trend -->
+  <rect x="408" y="190" width="364" height="232" rx="14" fill="#0b1120" fill-opacity="0.9" stroke="#334155"/>
+  <text x="426" y="218" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Physician Productivity &amp; ER Volume Trend</text>
+  <line x1="436" y1="260" x2="744" y2="260" stroke="#1e293b" stroke-dasharray="4 4"/>
+  <line x1="436" y1="305" x2="744" y2="305" stroke="#1e293b" stroke-dasharray="4 4"/>
+  <line x1="436" y1="350" x2="744" y2="350" stroke="#1e293b" stroke-dasharray="4 4"/>
+  <polyline points="440,345 495,315 550,325 605,275 660,285 715,248 742,256" fill="none" stroke="#34d399" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="440,365 495,355 550,338 605,342 660,318 715,305 742,295" fill="none" stroke="#22d3ee" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="605" cy="275" r="5" fill="#34d399"/>
+  <circle cx="715" cy="248" r="5" fill="#34d399"/>
+  <rect x="436" y="382" width="12" height="12" rx="3" fill="#34d399"/>
+  <text x="454" y="392" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Morning Shift</text>
+  <rect x="556" y="382" width="12" height="12" rx="3" fill="#22d3ee"/>
+  <text x="574" y="392" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Evening Shift</text>
+</svg>

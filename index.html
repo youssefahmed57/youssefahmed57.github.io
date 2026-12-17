@@ -161,27 +161,27 @@
                         <i class="fab fa-github"></i> <span>GitHub</span>
                     </a>
                     <a href="#contact" class="hero-social-link" aria-label="Direct Contact">
-                        <i class="fas fa-envelope"></i> <span>Contact</span>
+                        <i class="fas fa-envelope"></i> <span data-key="navContact">Contact</span>
                     </a>
                 </div>
 
                 <!-- Quick Proof / Impact Strip -->
-                <div class="hero-proof-strip" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:0.85rem;margin-top:1.75rem;max-width:560px;">
-                    <div style="background:rgba(15,15,46,0.55);border:1px solid rgba(255,255,255,0.08);border-radius:0.85rem;padding:0.75rem 0.9rem;text-align:center;backdrop-filter:blur(8px);">
-                        <div style="font-size:1.35rem;font-weight:800;color:var(--accent-cyan);">12+</div>
-                        <div style="font-size:0.75rem;color:var(--text-dark-muted);" data-key="proof1">Documented Projects</div>
+                <div class="hero-proof-strip">
+                    <div class="proof-card">
+                        <div class="proof-value proof-value--cyan">12+</div>
+                        <div class="proof-label" data-key="proof1">Documented Projects</div>
                     </div>
-                    <div style="background:rgba(15,15,46,0.55);border:1px solid rgba(255,255,255,0.08);border-radius:0.85rem;padding:0.75rem 0.9rem;text-align:center;backdrop-filter:blur(8px);">
-                        <div style="font-size:1.35rem;font-weight:800;color:#34d399;">4</div>
-                        <div style="font-size:0.75rem;color:var(--text-dark-muted);" data-key="proof2">Live Deployed Apps</div>
+                    <div class="proof-card">
+                        <div class="proof-value proof-value--green">4</div>
+                        <div class="proof-label" data-key="proof2">Live Deployed Apps</div>
                     </div>
-                    <div style="background:rgba(15,15,46,0.55);border:1px solid rgba(255,255,255,0.08);border-radius:0.85rem;padding:0.75rem 0.9rem;text-align:center;backdrop-filter:blur(8px);">
-                        <div style="font-size:1.35rem;font-weight:800;color:#fbbf24;">5.0 ★</div>
-                        <div style="font-size:0.75rem;color:var(--text-dark-muted);" data-key="proof3">Khamsat Rating</div>
+                    <div class="proof-card">
+                        <div class="proof-value proof-value--gold">5.0 ★</div>
+                        <div class="proof-label" data-key="proof3">Khamsat Rating</div>
                     </div>
-                    <div style="background:rgba(15,15,46,0.55);border:1px solid rgba(255,255,255,0.08);border-radius:0.85rem;padding:0.75rem 0.9rem;text-align:center;backdrop-filter:blur(8px);">
-                        <div style="font-size:1.35rem;font-weight:800;color:#a78bfa;">KSA &amp; EG</div>
-                        <div style="font-size:0.75rem;color:var(--text-dark-muted);" data-key="proof4">Client Deliveries</div>
+                    <div class="proof-card">
+                        <div class="proof-value proof-value--purple">KSA &amp; EG</div>
+                        <div class="proof-label" data-key="proof4">Client Deliveries</div>
                     </div>
                 </div>
             </div>
@@ -544,13 +544,14 @@
 
                 <!-- Project 5: Smart Museum & Tour Guide + RAG AI Assistant (Graduation Project) -->
                 <div class="project-card animate-on-scroll fade-in-up" data-category="automation">
-                    <div class="project-img-container" style="background:linear-gradient(135deg, #1e1b4b 0%, #312e81 50%, #0f172a 100%);display:flex;align-items:center;justify-content:center;position:relative;">
+                    <div class="project-img-container" style="position:relative;cursor:pointer;" onclick="openImageModal('images/proj-smart-museum.svg', 'https://github.com/youssefahmed57', '')">
+                        <img class="project-img" src="images/proj-smart-museum.svg" alt="Smart Museum &amp; Tour Guide + RAG AI" loading="lazy">
                         <span style="position:absolute;top:12px;left:12px;z-index:2;font-size:0.78rem;font-weight:700;padding:0.3rem 0.75rem;border-radius:1rem;background:rgba(10,10,26,0.88);backdrop-filter:blur(6px);border:1px solid rgba(6,182,212,0.45);color:var(--accent-cyan);display:flex;align-items:center;gap:0.4rem;">
                             <i class="fas fa-graduation-cap"></i> <span data-key="badgeGradProj">Graduation Project</span>
                         </span>
-                        <div style="text-align:center;color:rgba(255,255,255,0.9);">
-                            <i class="fas fa-landmark" style="font-size:3.2rem;color:#06b6d4;filter:drop-shadow(0 0 18px rgba(6,182,212,0.45));"></i>
-                            <div style="margin-top:0.6rem;font-size:0.85rem;font-weight:600;letter-spacing:0.5px;color:#cbd5e1;">Flutter + FastAPI + RAG AI</div>
+                        <div class="project-overlay">
+                            <span class="project-link" aria-label="Zoom Preview" title="Zoom Preview"><i class="fas fa-search-plus"></i></span>
+                            <a href="https://github.com/youssefahmed57" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();" class="project-link" aria-label="View on GitHub" title="View Source on GitHub"><i class="fab fa-github"></i></a>
                         </div>
                     </div>
                     <div class="project-content">
@@ -575,13 +576,13 @@
 
                 <!-- Project 6: Saudi Private Hospital — Executive Physician & Revenue BI Suite -->
                 <div class="project-card animate-on-scroll fade-in-up" data-category="data">
-                    <div class="project-img-container" style="background:linear-gradient(135deg, #064e3b 0%, #0f172a 60%, #1e1b4b 100%);display:flex;align-items:center;justify-content:center;position:relative;">
+                    <div class="project-img-container" style="position:relative;cursor:pointer;" onclick="openImageModal('images/proj-ksa-hospital-bi.svg', '', '')">
+                        <img class="project-img" src="images/proj-ksa-hospital-bi.svg" alt="Hospital Physician &amp; Revenue BI Suite" loading="lazy">
                         <span style="position:absolute;top:12px;left:12px;z-index:2;font-size:0.78rem;font-weight:700;padding:0.3rem 0.75rem;border-radius:1rem;background:rgba(10,10,26,0.88);backdrop-filter:blur(6px);border:1px solid rgba(16,185,129,0.45);color:#34d399;display:flex;align-items:center;gap:0.4rem;">
                             <i class="fas fa-briefcase"></i> <span data-key="badgeClientKSA">Client • Saudi Arabia</span>
                         </span>
-                        <div style="text-align:center;color:rgba(255,255,255,0.9);">
-                            <i class="fas fa-hospital-user" style="font-size:3.2rem;color:#34d399;filter:drop-shadow(0 0 18px rgba(16,185,129,0.45));"></i>
-                            <div style="margin-top:0.6rem;font-size:0.85rem;font-weight:600;letter-spacing:0.5px;color:#cbd5e1;">Power BI Semantic Model</div>
+                        <div class="project-overlay">
+                            <span class="project-link" aria-label="Zoom Preview" title="Zoom Preview"><i class="fas fa-search-plus"></i></span>
                         </div>
                     </div>
                     <div class="project-content">
@@ -605,18 +606,16 @@
 
                 <!-- Project 7: Code Belaraby — Full-Stack E-Learning Platform -->
                 <div class="project-card animate-on-scroll fade-in-up" data-category="fullstack">
-                    <div class="project-img-container" style="background:linear-gradient(135deg, #312e81 0%, #1e293b 60%, #0f172a 100%);display:flex;align-items:center;justify-content:center;position:relative;">
-                        <a href="https://uq2tn5flb5236qfdc1uz7fn1.72.62.148.31.sslip.io/" target="_blank" rel="noopener noreferrer"
+                    <div class="project-img-container" style="position:relative;cursor:pointer;" onclick="openImageModal('images/proj-code-belaraby.svg', '', 'https://uq2tn5flb5236qfdc1uz7fn1.72.62.148.31.sslip.io/')">
+                        <img class="project-img" src="images/proj-code-belaraby.svg" alt="Code Belaraby — E-Learning Platform" loading="lazy">
+                        <a href="https://uq2tn5flb5236qfdc1uz7fn1.72.62.148.31.sslip.io/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();"
                            style="position:absolute;top:12px;left:12px;z-index:2;font-size:0.78rem;font-weight:700;padding:0.3rem 0.75rem;border-radius:1rem;background:rgba(10,10,26,0.88);backdrop-filter:blur(6px);border:1px solid rgba(16,185,129,0.5);color:#34d399;display:flex;align-items:center;gap:0.45rem;text-decoration:none;">
                             <span style="width:8px;height:8px;border-radius:50%;background:#10b981;box-shadow:0 0 8px #10b981;display:inline-block;"></span>
                             <span data-key="badgeLiveApp">Live App</span>
                         </a>
-                        <div style="text-align:center;color:rgba(255,255,255,0.9);">
-                            <i class="fas fa-code" style="font-size:3.2rem;color:#a78bfa;filter:drop-shadow(0 0 18px rgba(124,58,237,0.45));"></i>
-                            <div style="margin-top:0.6rem;font-size:0.85rem;font-weight:600;letter-spacing:0.5px;color:#cbd5e1;">FastAPI + Next.js + Docker</div>
-                        </div>
                         <div class="project-overlay">
-                            <a href="https://uq2tn5flb5236qfdc1uz7fn1.72.62.148.31.sslip.io/" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="Open Live Platform" title="Open Live Platform" style="background:linear-gradient(135deg, #059669 0%, #10b981 100%);"><i class="fas fa-external-link-alt"></i></a>
+                            <span class="project-link" aria-label="Zoom Preview" title="Zoom Preview"><i class="fas fa-search-plus"></i></span>
+                            <a href="https://uq2tn5flb5236qfdc1uz7fn1.72.62.148.31.sslip.io/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();" class="project-link" aria-label="Open Live Platform" title="Open Live Platform" style="background:linear-gradient(135deg, #059669 0%, #10b981 100%);"><i class="fas fa-external-link-alt"></i></a>
                         </div>
                     </div>
                     <div class="project-content">
@@ -641,18 +640,16 @@
 
                 <!-- Project 8: Al-Aseel Coffee (بن الأصيل) — POS, E-Commerce & WhatsApp -->
                 <div class="project-card animate-on-scroll fade-in-up" data-category="fullstack">
-                    <div class="project-img-container" style="background:linear-gradient(135deg, #451a03 0%, #1c1917 60%, #0f172a 100%);display:flex;align-items:center;justify-content:center;position:relative;">
-                        <a href="https://al-aseel.72.62.148.31.sslip.io/shop" target="_blank" rel="noopener noreferrer"
+                    <div class="project-img-container" style="position:relative;cursor:pointer;" onclick="openImageModal('images/proj-al-aseel.svg', '', 'https://al-aseel.72.62.148.31.sslip.io/shop')">
+                        <img class="project-img" src="images/proj-al-aseel.svg" alt="Al-Aseel Coffee — Storefront &amp; POS" loading="lazy">
+                        <a href="https://al-aseel.72.62.148.31.sslip.io/shop" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();"
                            style="position:absolute;top:12px;left:12px;z-index:2;font-size:0.78rem;font-weight:700;padding:0.3rem 0.75rem;border-radius:1rem;background:rgba(10,10,26,0.88);backdrop-filter:blur(6px);border:1px solid rgba(16,185,129,0.5);color:#34d399;display:flex;align-items:center;gap:0.45rem;text-decoration:none;">
                             <span style="width:8px;height:8px;border-radius:50%;background:#10b981;box-shadow:0 0 8px #10b981;display:inline-block;"></span>
                             <span data-key="badgeLiveApp">Live App</span>
                         </a>
-                        <div style="text-align:center;color:rgba(255,255,255,0.9);">
-                            <i class="fas fa-mug-hot" style="font-size:3.2rem;color:#fbbf24;filter:drop-shadow(0 0 18px rgba(245,158,11,0.45));"></i>
-                            <div style="margin-top:0.6rem;font-size:0.85rem;font-weight:600;letter-spacing:0.5px;color:#cbd5e1;">Next.js + Electron POS + WhatsApp</div>
-                        </div>
                         <div class="project-overlay">
-                            <a href="https://al-aseel.72.62.148.31.sslip.io/shop" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="Open Live Storefront" title="Open Live Storefront" style="background:linear-gradient(135deg, #059669 0%, #10b981 100%);"><i class="fas fa-external-link-alt"></i></a>
+                            <span class="project-link" aria-label="Zoom Preview" title="Zoom Preview"><i class="fas fa-search-plus"></i></span>
+                            <a href="https://al-aseel.72.62.148.31.sslip.io/shop" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();" class="project-link" aria-label="Open Live Storefront" title="Open Live Storefront" style="background:linear-gradient(135deg, #059669 0%, #10b981 100%);"><i class="fas fa-external-link-alt"></i></a>
                         </div>
                     </div>
                     <div class="project-content">
@@ -677,13 +674,13 @@
 
                 <!-- Project 9: Cottonil Commercial & ERP Data Analytics -->
                 <div class="project-card animate-on-scroll fade-in-up" data-category="data">
-                    <div class="project-img-container" style="background:linear-gradient(135deg, #0c4a6e 0%, #0f172a 60%, #1e1b4b 100%);display:flex;align-items:center;justify-content:center;position:relative;">
+                    <div class="project-img-container" style="position:relative;cursor:pointer;" onclick="openImageModal('images/proj-cottonil-erp.svg', '', '')">
+                        <img class="project-img" src="images/proj-cottonil-erp.svg" alt="Cottonil Commercial &amp; ERP Analytics" loading="lazy">
                         <span style="position:absolute;top:12px;left:12px;z-index:2;font-size:0.78rem;font-weight:700;padding:0.3rem 0.75rem;border-radius:1rem;background:rgba(10,10,26,0.88);backdrop-filter:blur(6px);border:1px solid rgba(6,182,212,0.45);color:var(--accent-cyan);display:flex;align-items:center;gap:0.4rem;">
                             <i class="fas fa-boxes-stacked"></i> <span data-key="badgeCommercialData">Commercial ERP</span>
                         </span>
-                        <div style="text-align:center;color:rgba(255,255,255,0.9);">
-                            <i class="fas fa-file-invoice-dollar" style="font-size:3.2rem;color:#38bdf8;filter:drop-shadow(0 0 18px rgba(56,189,248,0.45));"></i>
-                            <div style="margin-top:0.6rem;font-size:0.85rem;font-weight:600;letter-spacing:0.5px;color:#cbd5e1;">Python + Excel + HTML Reports</div>
+                        <div class="project-overlay">
+                            <span class="project-link" aria-label="Zoom Preview" title="Zoom Preview"><i class="fas fa-search-plus"></i></span>
                         </div>
                     </div>
                     <div class="project-content">
@@ -707,13 +704,14 @@
 
                 <!-- Project 10: Shoplifting Detection System (YOLOv8) -->
                 <div class="project-card animate-on-scroll fade-in-up" data-category="ml">
-                    <div class="project-img-container" style="background:linear-gradient(135deg, #4c1d95 0%, #0f172a 60%, #1e293b 100%);display:flex;align-items:center;justify-content:center;position:relative;">
+                    <div class="project-img-container" style="position:relative;cursor:pointer;" onclick="openImageModal('images/proj-yolov8-shoplifting.svg', 'https://github.com/youssefahmed57', '')">
+                        <img class="project-img" src="images/proj-yolov8-shoplifting.svg" alt="Shoplifting Detection Using YOLOv8" loading="lazy">
                         <span style="position:absolute;top:12px;left:12px;z-index:2;font-size:0.78rem;font-weight:700;padding:0.3rem 0.75rem;border-radius:1rem;background:rgba(10,10,26,0.88);backdrop-filter:blur(6px);border:1px solid rgba(236,72,153,0.45);color:#f472b6;display:flex;align-items:center;gap:0.4rem;">
                             <i class="fas fa-eye"></i> <span data-key="badgeCompVision">Computer Vision</span>
                         </span>
-                        <div style="text-align:center;color:rgba(255,255,255,0.9);">
-                            <i class="fas fa-video" style="font-size:3.2rem;color:#f472b6;filter:drop-shadow(0 0 18px rgba(236,72,153,0.45));"></i>
-                            <div style="margin-top:0.6rem;font-size:0.85rem;font-weight:600;letter-spacing:0.5px;color:#cbd5e1;">YOLOv8 + Dockerized Inference</div>
+                        <div class="project-overlay">
+                            <span class="project-link" aria-label="Zoom Preview" title="Zoom Preview"><i class="fas fa-search-plus"></i></span>
+                            <a href="https://github.com/youssefahmed57" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();" class="project-link" aria-label="View on GitHub" title="View Source on GitHub"><i class="fab fa-github"></i></a>
                         </div>
                     </div>
                     <div class="project-content">
@@ -737,13 +735,14 @@
 
                 <!-- Project 11: Customer Churn & Value Prediction Suite -->
                 <div class="project-card animate-on-scroll fade-in-up" data-category="ml">
-                    <div class="project-img-container" style="background:linear-gradient(135deg, #1e3a8a 0%, #0f172a 60%, #312e81 100%);display:flex;align-items:center;justify-content:center;position:relative;">
+                    <div class="project-img-container" style="position:relative;cursor:pointer;" onclick="openImageModal('images/proj-customer-ml.svg', 'https://github.com/youssefahmed57', '')">
+                        <img class="project-img" src="images/proj-customer-ml.svg" alt="Customer Repurchase &amp; Value ML Suite" loading="lazy">
                         <span style="position:absolute;top:12px;left:12px;z-index:2;font-size:0.78rem;font-weight:700;padding:0.3rem 0.75rem;border-radius:1rem;background:rgba(10,10,26,0.88);backdrop-filter:blur(6px);border:1px solid rgba(79,70,229,0.5);color:#818cf8;display:flex;align-items:center;gap:0.4rem;">
                             <i class="fas fa-brain"></i> <span data-key="badgeMLSuite">Dual ML Pipeline</span>
                         </span>
-                        <div style="text-align:center;color:rgba(255,255,255,0.9);">
-                            <i class="fas fa-users-gear" style="font-size:3.2rem;color:#818cf8;filter:drop-shadow(0 0 18px rgba(129,140,248,0.45));"></i>
-                            <div style="margin-top:0.6rem;font-size:0.85rem;font-weight:600;letter-spacing:0.5px;color:#cbd5e1;">XGBoost + NN + Streamlit</div>
+                        <div class="project-overlay">
+                            <span class="project-link" aria-label="Zoom Preview" title="Zoom Preview"><i class="fas fa-search-plus"></i></span>
+                            <a href="https://github.com/youssefahmed57" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();" class="project-link" aria-label="View on GitHub" title="View Source on GitHub"><i class="fab fa-github"></i></a>
                         </div>
                     </div>
                     <div class="project-content">
@@ -767,18 +766,16 @@
 
                 <!-- Project 12: Omer Shop Management & POS System -->
                 <div class="project-card animate-on-scroll fade-in-up" data-category="fullstack">
-                    <div class="project-img-container" style="background:linear-gradient(135deg, #0f172a 0%, #164e63 60%, #0f172a 100%);display:flex;align-items:center;justify-content:center;position:relative;">
-                        <a href="https://o7to5d1nmhjqaammpchd9vqa.72.62.148.31.sslip.io" target="_blank" rel="noopener noreferrer"
+                    <div class="project-img-container" style="position:relative;cursor:pointer;" onclick="openImageModal('images/proj-omer-shop.svg', '', 'https://o7to5d1nmhjqaammpchd9vqa.72.62.148.31.sslip.io')">
+                        <img class="project-img" src="images/proj-omer-shop.svg" alt="Omer Shop Management &amp; POS System" loading="lazy">
+                        <a href="https://o7to5d1nmhjqaammpchd9vqa.72.62.148.31.sslip.io" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();"
                            style="position:absolute;top:12px;left:12px;z-index:2;font-size:0.78rem;font-weight:700;padding:0.3rem 0.75rem;border-radius:1rem;background:rgba(10,10,26,0.88);backdrop-filter:blur(6px);border:1px solid rgba(16,185,129,0.5);color:#34d399;display:flex;align-items:center;gap:0.45rem;text-decoration:none;">
                             <span style="width:8px;height:8px;border-radius:50%;background:#10b981;box-shadow:0 0 8px #10b981;display:inline-block;"></span>
                             <span data-key="badgeLiveApp">Live App</span>
                         </a>
-                        <div style="text-align:center;color:rgba(255,255,255,0.9);">
-                            <i class="fas fa-shop" style="font-size:3.2rem;color:#22d3ee;filter:drop-shadow(0 0 18px rgba(34,211,238,0.45));"></i>
-                            <div style="margin-top:0.6rem;font-size:0.85rem;font-weight:600;letter-spacing:0.5px;color:#cbd5e1;">React + Express + SQL.js</div>
-                        </div>
                         <div class="project-overlay">
-                            <a href="https://o7to5d1nmhjqaammpchd9vqa.72.62.148.31.sslip.io" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="Open Live System" title="Open Live System" style="background:linear-gradient(135deg, #059669 0%, #10b981 100%);"><i class="fas fa-external-link-alt"></i></a>
+                            <span class="project-link" aria-label="Zoom Preview" title="Zoom Preview"><i class="fas fa-search-plus"></i></span>
+                            <a href="https://o7to5d1nmhjqaammpchd9vqa.72.62.148.31.sslip.io" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();" class="project-link" aria-label="Open Live System" title="Open Live System" style="background:linear-gradient(135deg, #059669 0%, #10b981 100%);"><i class="fas fa-external-link-alt"></i></a>
                         </div>
                     </div>
                     <div class="project-content">
@@ -1524,7 +1521,7 @@
                 heroGreeting: "👋 Hello, I'm",
                 heroName: "Youssef Ahmed",
                 heroTitle: "Data Analyst & AI Automation Developer",
-                heroSubtitle: "Transforming raw data into clear business insights and routine workflows into dependable automation.",
+                heroSubtitle: "Turning data into actionable insights and repetitive workflows into practical automation.",
                 heroCTA1: '<i class="fas fa-folder-open"></i> <span>View Projects</span>',
                 heroCTA2: '<i class="fas fa-file-arrow-down"></i> <span>Download CV</span>',
 
@@ -1743,15 +1740,15 @@
                 badgeVerify: "Verified on Khamsat",
                 review1Badge: "Verified Delivery",
                 review1Quote: "“Professional work exceeding expectations, thank you!”",
-                review1Author: ".Ali S",
+                review1Author: '<span dir="ltr">Ali S.</span>',
                 review1Service: '<i class="fas fa-network-wired"></i> n8n Task Automation',
                 review4Badge: "Verified Delivery",
                 review4Quote: "“Service quality is excellent, communication is beyond excellent, truly outstanding work!”",
-                review4Author: ".Mostafa S",
+                review4Author: '<span dir="ltr">Mostafa S.</span>',
                 review4Service: '<i class="fas fa-chart-pie"></i> Power BI Data Analysis',
                 review6Badge: "Verified Delivery",
                 review6Quote: "“Classy style, a true professional and artist—definitely won’t be the last time I work with him!”",
-                review6Author: ".Adeeb T",
+                review6Author: '<span dir="ltr">Adeeb T.</span>',
                 review6Service: '<i class="fas fa-file-powerpoint"></i> Executive Presentation Design',
                 testimonialsKhamsatBtn: '<i class="fas fa-store"></i> <span>View All Reviews on Khamsat</span> <i class="fas fa-arrow-up-right-from-square"></i>',
 
@@ -1786,7 +1783,7 @@
                 formSuccess: "✅ Message sent successfully! I'll get back to you soon.",
                 formActivation: "📩 Message sent! Please check your email inbox to click the one-time activation link from FormSubmit.",
                 btnWhatsAppDirect: '<i class="fab fa-whatsapp"></i> <span>WhatsApp Direct</span>',
-                footerCopy: '&copy; <span id="currentYear">2024</span> Youssef Ahmed. All rights reserved. &bull; <a href="https://github.com/youssefahmed57/youssefahmed57.github.io" target="_blank" rel="noopener noreferrer" style="color:var(--accent-cyan);text-decoration:none;" aria-label="GitHub Repository"><i class="fab fa-github"></i> GitHub Repo</a>',
+                footerCopy: '&copy; <span id="currentYear">2026</span> Youssef Ahmed. All rights reserved. &bull; <a href="https://github.com/youssefahmed57/youssefahmed57.github.io" target="_blank" rel="noopener noreferrer" style="color:var(--accent-cyan);text-decoration:none;" aria-label="GitHub Repository"><i class="fab fa-github"></i> GitHub Repo</a>',
             },
             ar: {
                 logoName: "يوسف",
@@ -2028,15 +2025,15 @@
                 badgeVerify: "موثق على خمسات",
                 review1Badge: "تم التسليم",
                 review1Quote: "«عمل احترافي فوق المتوقع، شكراً لك»",
-                review1Author: ".Ali S",
+                review1Author: '<span dir="ltr">Ali S.</span>',
                 review1Service: '<i class="fas fa-network-wired"></i> أتمتة المهام بـ n8n',
                 review4Badge: "تم التسليم",
                 review4Quote: "«جودة الخدمة ممتازة، والتواصل فوق الممتاز، بارك الله في الشباب»",
-                review4Author: ".Mostafa S",
+                review4Author: '<span dir="ltr">Mostafa S.</span>',
                 review4Service: '<i class="fas fa-chart-pie"></i> تحليل البيانات بواسطة Power BI',
                 review6Badge: "تم التسليم",
                 review6Quote: "«أسلوب راقي، محترف وفنان، مو آخر مرة أتعامل معاه»",
-                review6Author: ".Adeeb T",
+                review6Author: '<span dir="ltr">Adeeb T.</span>',
                 review6Service: '<i class="fas fa-file-powerpoint"></i> تصميم Presentation احترافي',
                 testimonialsKhamsatBtn: '<i class="fas fa-store"></i> <span>مشاهدة جميع التقييمات على خمسات</span> <i class="fas fa-arrow-up-right-from-square"></i>',
 
@@ -2071,7 +2068,7 @@
                 formSuccess: "✅ تم إرسال رسالتك بنجاح! سأتواصل معك في أقرب وقت.",
                 formActivation: "📩 تم استقبال رسالتك! يرجى مراجعة بريدك الإلكتروني لتفعيل استقبال الرسائل بنقرة واحدة لأول مرة.",
                 btnWhatsAppDirect: '<i class="fab fa-whatsapp"></i> <span>واتساب مباشر</span>',
-                footerCopy: '&copy; <span id="currentYear">2024</span> يوسف أحمد. جميع الحقوق محفوظة. &bull; <a href="https://github.com/youssefahmed57/youssefahmed57.github.io" target="_blank" rel="noopener noreferrer" style="color:var(--accent-cyan);text-decoration:none;" aria-label="مستودع GitHub"><i class="fab fa-github"></i> مستودع GitHub</a>',
+                footerCopy: '&copy; <span id="currentYear">2026</span> يوسف أحمد. جميع الحقوق محفوظة. &bull; <a href="https://github.com/youssefahmed57/youssefahmed57.github.io" target="_blank" rel="noopener noreferrer" style="color:var(--accent-cyan);text-decoration:none;" aria-label="مستودع GitHub"><i class="fab fa-github"></i> مستودع GitHub</a>',
             }
         };
 
@@ -2119,6 +2116,12 @@
                     el.innerHTML = t[key];
                 }
             });
+
+            // Re-sync dynamic copyright year after translation update
+            const yrEl = document.getElementById('currentYear');
+            if (yrEl) {
+                yrEl.textContent = new Date().getFullYear();
+            }
 
             // Update input placeholders
             const nameEl = document.getElementById('name');

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#090d1f"/>
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="670" cy="70" r="140" fill="#06b6d4" opacity="0.08"/>
+  <circle cx="140" cy="390" r="160" fill="#6366f1" opacity="0.1"/>
+
+  <!-- Left Panel: Flutter Mobile App Mockup -->
+  <rect x="44" y="34" width="218" height="382" rx="26" fill="#0b1120" stroke="#334155" stroke-width="2.5"/>
+  <rect x="56" y="48" width="194" height="354" rx="18" fill="#111827"/>
+  <rect x="122" y="54" width="62" height="8" rx="4" fill="#1e293b"/>
+  <text x="72" y="84" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Smart Museum Guide</text>
+  <text x="72" y="100" fill="#22d3ee" font-family="Segoe UI, Arial, sans-serif" font-size="10">Flutter • QR &amp; TTS Passport</text>
+
+  <!-- QR Scanner Card inside Phone -->
+  <rect x="70" y="112" width="166" height="106" rx="12" fill="#1e293b" stroke="#06b6d4" stroke-opacity="0.5"/>
+  <rect x="116" y="126" width="74" height="58" rx="8" fill="#0f172a" stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <rect x="126" y="136" width="16" height="16" fill="#22d3ee" opacity="0.8"/>
+  <rect x="164" y="136" width="16" height="16" fill="#22d3ee" opacity="0.8"/>
+  <rect x="126" y="160" width="16" height="14" fill="#22d3ee" opacity="0.8"/>
+  <rect x="150" y="154" width="28" height="20" fill="#818cf8" opacity="0.7"/>
+  <text x="153" y="205" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">Scan Exhibit QR Code</text>
+
+  <!-- Exhibit Card -->
+  <rect x="70" y="230" width="166" height="88" rx="12" fill="#1e1b4b" stroke="#6366f1" stroke-opacity="0.5"/>
+  <circle cx="96" cy="260" r="14" fill="url(#goldGrad)" opacity="0.9"/>
+  <text x="118" y="256" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Tutankhamun Gallery</text>
+  <text x="118" y="272" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="9.5">18th Dynasty • Hall B-04</text>
+  <!-- TTS Waveform -->
+  <rect x="82" y="290" width="4" height="12" rx="2" fill="#22d3ee"/>
+  <rect x="90" y="285" width="4" height="22" rx="2" fill="#22d3ee"/>
+  <rect x="98" y="288" width="4" height="16" rx="2" fill="#818cf8"/>
+  <rect x="106" y="283" width="4" height="26" rx="2" fill="#22d3ee"/>
+  <rect x="114" y="289" width="4" height="14" rx="2" fill="#818cf8"/>
+  <rect x="122" y="286" width="4" height="20" rx="2" fill="#22d3ee"/>
+  <text x="136" y="300" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="9.5">TTS Audio Playing...</text>
+
+  <!-- Museum Passport Badge -->
+  <rect x="70" y="330" width="166" height="54" rx="12" fill="#0f172a" stroke="#334155"/>
+  <text x="84" y="352" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700">Museum Passport • 14/20</text>
+  <rect x="84" y="362" width="138" height="8" rx="4" fill="#1e293b"/>
+  <rect x="84" y="362" width="98" height="8" rx="4" fill="url(#cyanGrad)"/>
+
+  <!-- Right Panel: RAG AI Assistant & React Web Guide -->
+  <rect x="290" y="34" width="466" height="382" rx="18" fill="#0b1120" stroke="#334155" stroke-width="1.5"/>
+  <!-- Top Bar -->
+  <rect x="290" y="34" width="466" height="44" rx="18" fill="#111827"/>
+  <circle cx="316" cy="56" r="5" fill="#ef4444"/>
+  <circle cx="332" cy="56" r="5" fill="#f59e0b"/>
+  <circle cx="348" cy="56" r="5" fill="#10b981"/>
+  <text x="372" y="60" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">Advanced RAG AI Assistant • Gemini + MongoDB + FastAPI</text>
+
+  <!-- User Question -->
+  <rect x="410" y="96" width="320" height="44" rx="12" fill="#312e81"/>
+  <text x="426" y="115" fill="#e0e7ff" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">Visitor: "When was this golden mask crafted and</text>
+  <text x="426" y="130" fill="#e0e7ff" font-family="Segoe UI, Arial, sans-serif" font-size="11">which hall displays related artifacts?"</text>
+
+  <!-- RAG Response -->
+  <rect x="316" y="156" width="414" height="128" rx="12" fill="#1e293b" stroke="#06b6d4" stroke-opacity="0.45"/>
+  <rect x="330" y="170" width="98" height="20" rx="10" fill="#06b6d4" fill-opacity="0.18"/>
+  <text x="379" y="184" text-anchor="middle" fill="#22d3ee" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700">RAG Grounded</text>
+  <text x="330" y="210" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Crafted c. 1323 BCE (18th Dynasty) using 11 kg solid gold.</text>
+  <text x="330" y="228" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11">Related funerary treasures are displayed in Hall B-04 &amp; C-02.</text>
+  <rect x="330" y="244" width="160" height="24" rx="6" fill="#0f172a"/>
+  <text x="340" y="260" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="10">Source: Exhibit Catalog #104</text>
+  <rect x="502" y="244" width="142" height="24" rx="6" fill="#0f172a"/>
+  <text x="512" y="260" fill="#a78bfa" font-family="Segoe UI, Arial, sans-serif" font-size="10">Vector Match: 0.94</text>
+
+  <!-- Architecture Stack Strip -->
+  <rect x="316" y="302" width="414" height="92" rx="12" fill="#111827" stroke="#334155"/>
+  <text x="334" y="324" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700">SYSTEM ARCHITECTURE</text>
+  <rect x="334" y="338" width="88" height="38" rx="8" fill="#1e293b" stroke="#22d3ee" stroke-opacity="0.5"/>
+  <text x="378" y="361" text-anchor="middle" fill="#22d3ee" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Flutter App</text>
+  <rect x="432" y="338" width="88" height="38" rx="8" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.5"/>
+  <text x="476" y="361" text-anchor="middle" fill="#a78bfa" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">React Guide</text>
+  <rect x="530" y="338" width="88" height="38" rx="8" fill="#1e293b" stroke="#34d399" stroke-opacity="0.5"/>
+  <text x="574" y="361" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">FastAPI + JWT</text>
+  <rect x="628" y="338" width="86" height="38" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-opacity="0.5"/>
+  <text x="671" y="361" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">MongoDB</text>
+</svg>

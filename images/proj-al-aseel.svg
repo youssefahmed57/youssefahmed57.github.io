@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="creamBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fdf8f3"/>
+      <stop offset="100%" stop-color="#f3ece2"/>
+    </linearGradient>
+    <linearGradient id="forest" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#14532d"/>
+      <stop offset="100%" stop-color="#166534"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#creamBg)"/>
+  <!-- Storefront Header -->
+  <rect x="0" y="0" width="800" height="58" fill="#14532d"/>
+  <text x="760" y="35" text-anchor="end" fill="#fef3c7" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800">بن الأصيل</text>
+  <text x="640" y="35" text-anchor="end" fill="#dcfce7" font-family="Segoe UI, Arial, sans-serif" font-size="12">المتجر</text>
+  <text x="560" y="35" text-anchor="end" fill="#dcfce7" font-family="Segoe UI, Arial, sans-serif" font-size="12">تتبع الطلب</text>
+  <rect x="34" y="15" width="96" height="28" rx="14" fill="#d97706"/>
+  <text x="82" y="33" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">السلة (1)</text>
+
+  <!-- Title & Category Chips -->
+  <text x="760" y="96" text-anchor="end" fill="#14532d" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="800">كل منتجات القهوة</text>
+  <rect x="650" y="114" width="110" height="28" rx="14" fill="#14532d"/>
+  <text x="705" y="132" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">كل المنتجات</text>
+  <rect x="530" y="114" width="108" height="28" rx="14" fill="#ffffff" stroke="#d6d3d1"/>
+  <text x="584" y="132" text-anchor="middle" fill="#44403c" font-family="Segoe UI, Arial, sans-serif" font-size="11">سينجل أوريجن</text>
+  <rect x="424" y="114" width="94" height="28" rx="14" fill="#ffffff" stroke="#d6d3d1"/>
+  <text x="471" y="132" text-anchor="middle" fill="#44403c" font-family="Segoe UI, Arial, sans-serif" font-size="11">التوليفات</text>
+  <rect x="328" y="114" width="84" height="28" rx="14" fill="#ffffff" stroke="#d6d3d1"/>
+  <text x="370" y="132" text-anchor="middle" fill="#44403c" font-family="Segoe UI, Arial, sans-serif" font-size="11">الباقات</text>
+
+  <!-- 4 Product Cards -->
+  <!-- Card 1 -->
+  <rect x="36" y="162" width="168" height="248" rx="14" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.5"/>
+  <rect x="48" y="174" width="144" height="122" rx="10" fill="#451a03"/>
+  <circle cx="120" cy="235" r="32" fill="#92400e"/>
+  <text x="120" y="241" text-anchor="middle" fill="#fef3c7" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">COLOMBIA</text>
+  <text x="184" y="322" text-anchor="end" fill="#1c1917" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">قهوة كولومبي فاخر</text>
+  <text x="184" y="344" text-anchor="end" fill="#15803d" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800">240 EGP</text>
+  <rect x="48" y="362" width="144" height="32" rx="8" fill="#14532d"/>
+  <text x="120" y="382" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">أضف للسلة</text>
+
+  <!-- Card 2 -->
+  <rect x="222" y="162" width="168" height="248" rx="14" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.5"/>
+  <rect x="234" y="174" width="144" height="122" rx="10" fill="#292524"/>
+  <circle cx="306" cy="235" r="32" fill="#78350f"/>
+  <text x="306" y="241" text-anchor="middle" fill="#fef3c7" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">BRAZIL</text>
+  <text x="370" y="322" text-anchor="end" fill="#1c1917" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">برازيل سانتوس</text>
+  <text x="370" y="344" text-anchor="end" fill="#15803d" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800">210 EGP</text>
+  <rect x="234" y="362" width="144" height="32" rx="8" fill="#14532d"/>
+  <text x="306" y="382" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">أضف للسلة</text>
+
+  <!-- Card 3 -->
+  <rect x="408" y="162" width="168" height="248" rx="14" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.5"/>
+  <rect x="420" y="174" width="144" height="122" rx="10" fill="#3f2e21"/>
+  <circle cx="492" cy="235" r="32" fill="#b45309"/>
+  <text x="492" y="241" text-anchor="middle" fill="#fef3c7" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">GUATEMALA</text>
+  <text x="556" y="322" text-anchor="end" fill="#1c1917" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">جواتيمالا أنتيجوا</text>
+  <text x="556" y="344" text-anchor="end" fill="#15803d" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800">265 EGP</text>
+  <rect x="420" y="362" width="144" height="32" rx="8" fill="#14532d"/>
+  <text x="492" y="382" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">أضف للسلة</text>
+
+  <!-- Card 4 -->
+  <rect x="594" y="162" width="168" height="248" rx="14" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.5"/>
+  <rect x="606" y="174" width="144" height="122" rx="10" fill="#1c1917"/>
+  <circle cx="678" cy="235" r="32" fill="#92400e"/>
+  <text x="678" y="241" text-anchor="middle" fill="#fef3c7" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">NICARAGUA</text>
+  <text x="742" y="322" text-anchor="end" fill="#1c1917" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">نيكاراجوا محمصة</text>
+  <text x="742" y="344" text-anchor="end" fill="#15803d" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800">250 EGP</text>
+  <rect x="606" y="362" width="144" height="32" rx="8" fill="#14532d"/>
+  <text x="678" y="382" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">أضف للسلة</text>
+
+  <!-- Bottom Ecosystem Bar -->
+  <rect x="36" y="420" width="726" height="22" rx="6" fill="#14532d" fill-opacity="0.1"/>
+  <text x="400" y="435" text-anchor="middle" fill="#14532d" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700">Next.js + Drizzle ORM + PostgreSQL + Electron Windows POS + WhatsApp Ordering</text>
+</svg>

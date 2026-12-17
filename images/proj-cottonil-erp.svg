@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0c4a6e"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect x="28" y="24" width="744" height="50" rx="12" fill="#0b1120" stroke="#38bdf8" stroke-opacity="0.35"/>
+  <text x="48" y="54" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Cottonil Commercial &amp; ERP Analytics Pipeline</text>
+  <rect x="580" y="36" width="176" height="26" rx="13" fill="#0c4a6e" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <text x="668" y="53" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">Python • Pandas • Excel</text>
+
+  <!-- Gross vs Net Sales Card -->
+  <rect x="28" y="92" width="466" height="190" rx="14" fill="#0b1120" stroke="#334155"/>
+  <text x="48" y="120" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Gross vs. Net Sales Reconciliation (Pre / Post Discount)</text>
+  <rect x="64" y="148" width="42" height="96" rx="5" fill="#38bdf8"/>
+  <rect x="112" y="168" width="42" height="76" rx="5" fill="#10b981"/>
+  <rect x="184" y="138" width="42" height="106" rx="5" fill="#38bdf8"/>
+  <rect x="232" y="160" width="42" height="84" rx="5" fill="#10b981"/>
+  <rect x="304" y="154" width="42" height="90" rx="5" fill="#38bdf8"/>
+  <rect x="352" y="174" width="42" height="70" rx="5" fill="#10b981"/>
+  <text x="108" y="264" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Branch A</text>
+  <text x="228" y="264" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Branch B</text>
+  <text x="348" y="264" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Wholesale</text>
+  <rect x="412" y="156" width="12" height="12" rx="3" fill="#38bdf8"/>
+  <text x="430" y="166" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="10">Gross</text>
+  <rect x="412" y="180" width="12" height="12" rx="3" fill="#10b981"/>
+  <text x="430" y="190" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="10">Net</text>
+
+  <!-- Discount Impact Gauge Card -->
+  <rect x="510" y="92" width="262" height="190" rx="14" fill="#0b1120" stroke="#334155"/>
+  <text x="530" y="120" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Inventory &amp; Discount Audit</text>
+  <circle cx="641" cy="196" r="50" fill="none" stroke="#1e293b" stroke-width="12"/>
+  <circle cx="641" cy="196" r="50" fill="none" stroke="#38bdf8" stroke-width="12" stroke-dasharray="235 314" stroke-linecap="round"/>
+  <text x="641" y="195" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="800">94.2%</text>
+  <text x="641" y="213" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="10">ERP Reconciled</text>
+
+  <!-- Bottom Table: Stocktaking & Supplier Balances -->
+  <rect x="28" y="298" width="744" height="124" rx="14" fill="#0b1120" stroke="#334155"/>
+  <text x="48" y="324" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">Automated Arabic ERP Reconciliation Output (Sales • Stocktaking • Supplier Ledgers)</text>
+  <rect x="48" y="338" width="704" height="24" rx="5" fill="#1e293b"/>
+  <text x="64" y="354" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700">SKU / Ledger</text>
+  <text x="270" y="354" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700">Item Movement</text>
+  <text x="450" y="354" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700">Discount Impact</text>
+  <text x="620" y="354" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700">Net Balance</text>
+  <text x="64" y="382" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">CTN-1042 • Cotton Basics</text>
+  <text x="270" y="382" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">1,420 Units</text>
+  <text x="450" y="382" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">-6.4%</text>
+  <text x="620" y="382" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Matched ✓</text>
+  <text x="64" y="404" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">SUP-208 • Textile Vendor</text>
+  <text x="270" y="404" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">890 Units</text>
+  <text x="450" y="404" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">-4.1%</text>
+  <text x="620" y="404" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Matched ✓</text>
+</svg>

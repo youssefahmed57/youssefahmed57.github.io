@@ -3524,3 +3524,69 @@ body.rtl .faq-answer,
 body[dir="rtl"] .faq-answer {
     text-align: right;
 }
+
+/* ==========================================================================
+   23. HERO PROOF STRIP (DARK & LIGHT MODE)
+   ========================================================================== */
+.hero-proof-strip {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(125px, 1fr));
+    gap: 0.85rem;
+    margin-top: 1.75rem;
+    max-width: 590px;
+}
+
+.proof-card {
+    background: rgba(15, 15, 46, 0.58);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 0.85rem;
+    padding: 0.75rem 0.9rem;
+    text-align: center;
+    backdrop-filter: blur(8px);
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.proof-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(6, 182, 212, 0.35);
+}
+
+.proof-value {
+    font-size: 1.3rem;
+    font-weight: 800;
+    line-height: 1.25;
+    white-space: nowrap;
+}
+
+.proof-value--cyan { color: var(--accent-cyan); }
+.proof-value--green { color: #34d399; }
+.proof-value--gold { color: #fbbf24; }
+.proof-value--purple { color: #a78bfa; }
+
+.proof-label {
+    font-size: 0.75rem;
+    color: var(--text-dark-muted);
+    margin-top: 0.2rem;
+}
+
+body.light-mode .proof-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+}
+
+body.light-mode .proof-card:hover {
+    border-color: #93c5fd;
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.12);
+}
+
+body.light-mode .proof-value--cyan { color: #0284c7; }
+body.light-mode .proof-value--green { color: #059669; }
+body.light-mode .proof-value--gold { color: #d97706; }
+body.light-mode .proof-value--purple { color: #2563eb; }
+
+body.light-mode .proof-label {
+    color: #475569;
+    font-weight: 500;
+}
+
